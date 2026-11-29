@@ -507,6 +507,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://imageoptim.com/">ImageOptim</a></strong><br><sub>Compress images without losing quality. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/lumiphoto.png" width="48" height="48" alt="LumiPhoto icon"></td>
+<td><strong><a href="https://lumiphoto.app">LumiPhoto</a></strong><br><sub>Non-destructive RAW editor and local Mac photo catalog with XMP sidecars. <code>Free</code></sub></td>
+</tr>
+<tr>
 <td width="64"></td>
 <td><strong><a href="https://www.pixaveapp.com/">Pixave</a></strong><br><sub>Ultimate image organizer and viewer. <code>Paid</code></sub></td>
 </tr>
@@ -875,6 +879,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://cleanshot.com/">CleanShot X</a></strong><br><sub>Capture your Mac's screen like a pro. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/cliplume.png" width="48" height="48" alt="Cliplume icon"></td>
+<td><strong><a href="https://cliplume.app">Cliplume</a></strong><br><sub>Window recorder and clip editor with timed zooms and permanent solid boxes. <code>Paid</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/gifox.png" width="48" height="48" alt="Gifox icon"></td>
 <td><strong><a href="https://gifox.app/">Gifox</a></strong><br><sub>Delightful GIF recording and sharing. <code>Paid</code></sub></td>
 </tr>
@@ -1031,6 +1039,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <tr>
 <td width="64"><img src="resources/icons/the-unarchiver.png" width="48" height="48" alt="The Unarchiver icon"></td>
 <td><strong><a href="https://theunarchiver.com/">The Unarchiver</a></strong><br><sub>Extract many archive formats. <code>Free</code></sub></td>
+</tr>
+<tr>
+<td width="64"><img src="resources/icons/tidywake.png" width="48" height="48" alt="Tidywake icon"></td>
+<td><strong><a href="https://tidywake.app">Tidywake</a></strong><br><sub>Proportional storage map and exact duplicate finder that flags APFS clones. <code>Paid</code></sub></td>
 </tr>
 <tr>
 <td width="64"><img src="resources/icons/widgetscape.png" width="48" height="48" alt="Widgetscape icon"></td>
