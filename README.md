@@ -218,6 +218,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 
 <table>
 <tr>
+<td width="64"><img src="resources/icons/linkerbell.png" width="48" height="48" alt="LinkerBell icon"></td>
+<td><strong><a href="https://www.linkerbell.app">LinkerBell</a></strong><br><sub>Browser picker that opens each link in the right browser, profile or open window. <code>Free</code> <code>EU</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/orion.png" width="48" height="48" alt="Orion icon"></td>
 <td><strong><a href="https://browser.kagi.com/">Orion</a></strong><br><sub>Lightweight WebKit browser with zero telemetry. <code>Free</code></sub></td>
 </tr>
