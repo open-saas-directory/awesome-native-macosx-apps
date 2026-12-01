@@ -455,6 +455,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://www.namequick.app">NameQuick</a></strong><br><sub>AI-powered file renaming using GPT, Gemini, or local LLMs. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/paperbay.png" width="48" height="48" alt="Paperbay icon"></td>
+<td><strong><a href="https://paperbay.app">Paperbay</a></strong><br><sub>Files scans and PDFs into your own folders, named the way you name them. <code>Paid</code></sub></td>
+</tr>
+<tr>
 <td width="64"></td>
 <td><strong><a href="https://www.cocoatech.io/">Path Finder</a></strong><br><sub>Powerful Finder alternative. <code>Paid</code></sub></td>
 </tr>
