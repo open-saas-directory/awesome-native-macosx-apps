@@ -214,6 +214,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | iTerm2 | `resources/icons/iterm2.png` | https://iterm2.com/favicon.ico (official site) |
 | nvALT | `resources/icons/nvalt.png` | https://brettterpstra.com/favicon-180.png (official site) |
 | xScope | `resources/icons/xscope.png` | https://xscopeapp.com/apple-touch-icon.png (official site) |
+| KeyFlag | `resources/icons/keyflag.png` | https://github.com/kurtcz/KeyFlag — Resources/AppIcon.icns (official repo, converted from ICNS, resized to 64x64) |
 
 ## Apps without a usable icon
 
