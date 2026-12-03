@@ -581,6 +581,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://commitments.pages.dev/">Commitments</a></strong><br><sub>Your tasks in menu bar. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/crest.png" width="48" height="48" alt="Crest icon"></td>
+<td><strong><a href="https://crestnotch.app/?ref=awesome-native-macosx-apps">Crest</a></strong><br><sub>Notch app for AI coding CLI approvals, music, shelf, passwords and 2FA. <code>Paid</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/datweatherdoe.png" width="48" height="48" alt="DatWeatherDoe icon"></td>
 <td><strong><a href="https://github.com/inderdhir/DatWeatherDoe">DatWeatherDoe</a></strong><br><sub>Simple menu bar weather app. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
