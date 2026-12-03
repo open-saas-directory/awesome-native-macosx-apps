@@ -713,6 +713,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://github.com/alkalim/Knopo">Knopo</a></strong><br><sub>Local-first Markdown outliner with backlinks and queries. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/knovum.png" width="48" height="48" alt="Knovum icon"></td>
+<td><strong><a href="https://github.com/madebyzan/knovum">Knovum</a></strong><br><sub>Local-first AI knowledge workspace with answers cited to the page, paragraph or timestamp. <code>Free</code> <code>Open Source</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/fsnotes.png" width="48" height="48" alt="FSNotes icon"></td>
 <td><strong><a href="https://fsnot.es/">FSNotes</a></strong><br><sub>Modern notes manager for macOS. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
