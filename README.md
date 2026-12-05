@@ -861,6 +861,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td width="64"><img src="resources/icons/speakmac.png" width="48" height="48" alt="Speakmac icon"></td>
 <td><strong><a href="https://www.speakmac.app/">Speakmac</a></strong><br><sub>Offline hotkey dictation for macOS that types into any app using on-device transcription. <code>One-Time Subscription</code></sub></td>
 </tr>
+<tr>
+<td width="64"><img src="resources/icons/yap.png" width="48" height="48" alt="Yap icon"></td>
+<td><strong><a href="https://yapapp.cc">Yap</a></strong><br><sub>Offline on-device voice dictation for macOS using Parakeet v3 and Whisper with custom vocabulary, 25+ languages, and zero cloud audio uploads. <code>Paid</code> <code>Setapp</code> <code>App Store</code></sub></td>
+</tr>
 </table>
 
 ## Screenshot & Recording
