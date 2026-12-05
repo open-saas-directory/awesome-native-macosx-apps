@@ -194,6 +194,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | Ulysses | `resources/icons/ulysses.png` | https://ulysses.app/assets/images/favicon/apple-touch-icon.png?v1 (official site) |
 | Unclutter | `resources/icons/unclutter.png` | https://unclutterapp.com/images/unclutter/app-icon/256.png (official site) |
 | Usage | `resources/icons/usage.png` | https://framerusercontent.com/images/DjRjdI3VbfdbORh5tXnsvnimJ0.png (official site) |
+| Usagebar | `resources/icons/usagebar.png` | https://raw.githubusercontent.com/betoxf/Usagebar/main/assets/brand/usagebar-icon.png (official GitHub repository, resized from 1024x1024 PNG) |
 | VLC | `resources/icons/vlc.png` | https://images.videolan.org/images/favicon.ico (official site) |
 | Vibedock | `resources/icons/vibedock.png` | https://vibedock.dev/icon.png (official site) |
 | VimR | `resources/icons/vimr.png` | https://twitter.com/apple-touch-icon.png (official site) |
