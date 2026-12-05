@@ -48,6 +48,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | DMGKit | `resources/icons/dmgkit.png` | https://assets.macnative.io/logo/a99887e3-932d-4098-8867-d96e01474233.png (MacNative.io listing) |
 | DOT | `resources/icons/dot.png` | https://plastic.audio/dot/img/apple-touch-icon.png (official site) |
 | Dozer | `resources/icons/dozer.png` | GitHub repo Mortennn/Dozer — Dozer/Other/Assets.xcassets/AppIcon.appiconset/Icon_256x256.png |
+| DreamyMac | `resources/icons/dreamymac.png` | https://dreamymac.com/assets/icons/app-icon-180-winter.png (official site) |
 | Due | `resources/icons/due.png` | https://www.dueapp.com/apple-touch-icon.png (official site) |
 | DynamicHorizon | `resources/icons/dynamichorizon.png` | https://dynamichorizon.app/assets/brand/apple-touch-icon.png (official site) |
 | Encrypto | `resources/icons/encrypto.png` | https://cdn3.macpaw.com/images/favicons/apple-touch-icon.png?id=92af76cf08117ef48964c0c815b89f3b (official site) |
