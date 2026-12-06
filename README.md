@@ -3,7 +3,7 @@
 Discover high-quality macOS apps built with Swift, SwiftUI, and AppKit — fast, lightweight, and made for your Mac.
 
 <p align="center">
-  <a href="https://macnative.substack.com/"><img src="resources/header-cards/newsletter.svg" width="32%" alt="Newsletter: Native apps, in your inbox. Subscribe →"></a>
+  <a href="https://macnative.io/newsletter"><img src="resources/header-cards/newsletter.svg" width="32%" alt="Newsletter: Native apps, in your inbox. Subscribe →"></a>
   <a href="https://macnative.io/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=native_apps_list&amp;utm_content=readme_header"><img src="resources/header-cards/directory.svg" width="32%" alt="MacNative.io: Find your next favorite app. Explore the website →"></a>
   <a href="https://macnative.io/submit"><img src="resources/header-cards/submit.svg" width="32%" alt="Submit your app: Built something for Mac? Submit your app →"></a>
 </p>
@@ -63,32 +63,8 @@ Sponsored by apps on the [MacNative Pro plan](https://macnative.io/pricing). Nat
 
 <table>
 <tr>
-<td width="64"><img src="resources/icons/sidenotes.png" width="48" height="48" alt="SideNotes icon"></td>
-<td><strong><a href="https://www.apptorium.com/sidenotes?utm_source=awesome-native-macosx-apps&utm_medium=readme&utm_campaign=featured">SideNotes</a></strong><br><sub>Native macOS notes that slide out from your screen edge to capture tasks, links, and snippets.</sub></td>
-</tr>
-<tr>
-<td width="64"><img src="resources/icons/notchlight.png" width="48" height="48" alt="Notchlight icon"></td>
-<td><strong><a href="https://notchlight.com?utm_source=awesome-native-macosx-apps&utm_medium=readme&utm_campaign=featured">Notchlight</a></strong><br><sub>Live widgets on your Mac's lock screen and a Dynamic Island in the notch for music, calls, and trips.</sub></td>
-</tr>
-<tr>
-<td width="64"><img src="resources/icons/flow-diagram.png" width="48" height="48" alt="Flow Diagram icon"></td>
-<td><strong><a href="https://www.pointbluetech.com/flowdiagram/index.html?utm_source=awesome-native-macosx-apps&utm_medium=readme&utm_campaign=featured">Flow Diagram</a></strong><br><sub>Flow Diagram turns a messy photo or a quick sketch into a diagram you can edit, share and keep.</sub></td>
-</tr>
-<tr>
-<td width="64"><img src="resources/icons/fuse-caption-studio.png" width="48" height="48" alt="Fuse Caption Studio icon"></td>
-<td><strong><a href="https://fusecaptionstudio.com?utm_source=awesome-native-macosx-apps&utm_medium=readme&utm_campaign=featured">Fuse Caption Studio</a></strong><br><sub>Transcribes and translates media into editable captions with a video-editor-style timeline.</sub></td>
-</tr>
-<tr>
-<td width="64"><img src="resources/icons/strata-files.png" width="48" height="48" alt="Strata Files icon"></td>
-<td><strong><a href="https://stratafiles.app?utm_source=awesome-native-macosx-apps&utm_medium=readme&utm_campaign=featured">Strata Files</a></strong><br><sub>A free, open-source Finder alternative with instant search, folder sizes, and a disk usage map.</sub></td>
-</tr>
-<tr>
-<td width="64"><img src="resources/icons/dmgkit.png" width="48" height="48" alt="DMGKit icon"></td>
-<td><strong><a href="https://dmgkit.app?utm_source=awesome-native-macosx-apps&utm_medium=readme&utm_campaign=featured">DMGKit</a></strong><br><sub>Signs, notarizes, staples, and packages Mac apps into DMG or PKG installers, ready to share.</sub></td>
-</tr>
-<tr>
-<td width="64"><img src="resources/icons/footages.png" width="48" height="48" alt="Footages icon"></td>
-<td><strong><a href="https://footages.somenkov.com?utm_source=awesome-native-macosx-apps&utm_medium=readme&utm_campaign=featured">Footages</a></strong><br><sub>Video organizer for Mac: import camera cards safely and keep every clip across all your drives in one library.</sub></td>
+<td width="64"><img src="resources/icons/dbeard.png" width="48" height="48" alt="DBeard icon"></td>
+<td><strong><a href="https://dbeard.app?utm_source=awesome-native-macosx-apps&utm_medium=readme&utm_campaign=featured">DBeard</a></strong><br><sub>One native Mac GUI for 50+ SQL, NoSQL, search, and analytics data sources.</sub></td>
 </tr>
 </table>
 
@@ -116,8 +92,8 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://mole.fit/">Mole</a></strong><br><sub>Uninstall apps properly, clean caches, and reclaim disk space — all in one tool.</sub></td>
 </tr>
 <tr>
-<td width="64"><img src="resources/icons/iterm2.png" width="48" height="48" alt="iTerm2 icon"></td>
-<td><strong><a href="https://iterm2.com/">iTerm2</a></strong><br><sub>The terminal macOS should have shipped with. Tabs, split panes, search, and more.</sub></td>
+<td width="64"><img src="resources/icons/rex.png" width="48" height="48" alt="Rex icon"></td>
+<td><strong><a href="https://www.superlogical.com/rex">Rex</a></strong><br><sub>A terminal with built-in multiplexing. Sessions persist after you close the window, so you can pick up right where you left off.</sub></td>
 </tr>
 <tr>
 <td width="64"><img src="resources/icons/tinycast.png" width="48" height="48" alt="TinyCast icon"></td>
@@ -315,6 +291,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 
 <table>
 <tr>
+<td width="64"><img src="resources/icons/flow-diagram.png" width="48" height="48" alt="Flow Diagram icon"></td>
+<td><strong><a href="https://www.pointbluetech.com/flowdiagram/index.html">Flow Diagram</a></strong><br><sub>Turns a photo or quick sketch into an editable diagram. <code>Paid</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/iconjar.png" width="48" height="48" alt="IconJar icon"></td>
 <td><strong><a href="https://geticonjar.com/">IconJar</a></strong><br><sub>Icon management tool for designers. <code>Paid</code></sub></td>
 </tr>
@@ -352,6 +332,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <tr>
 <td width="64"><img src="resources/icons/devutils.png" width="48" height="48" alt="DevUtils icon"></td>
 <td><strong><a href="https://devutils.com/">DevUtils</a></strong><br><sub>All-in-one offline toolbox for developers (42+ tools). <code>Freemium</code></sub></td>
+</tr>
+<tr>
+<td width="64"><img src="resources/icons/dmgkit.png" width="48" height="48" alt="DMGKit icon"></td>
+<td><strong><a href="https://dmgkit.app">DMGKit</a></strong><br><sub>Signs, notarizes, staples, and packages Mac apps into DMG or PKG installers. <code>Paid</code></sub></td>
 </tr>
 <tr>
 <td width="64"><img src="resources/icons/macsmith.png" width="48" height="48" alt="Macsmith icon"></td>
@@ -465,6 +449,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <tr>
 <td width="64"><img src="resources/icons/encrypto.png" width="48" height="48" alt="Encrypto icon"></td>
 <td><strong><a href="https://macpaw.com/encrypto">Encrypto</a></strong><br><sub>Encrypt files with AES-256 encryption. <code>Free</code></sub></td>
+</tr>
+<tr>
+<td width="64"><img src="resources/icons/strata-files.png" width="48" height="48" alt="Strata Files icon"></td>
+<td><strong><a href="https://stratafiles.app">Strata Files</a></strong><br><sub>Finder alternative with instant search, folder sizes, and a disk usage map. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
 </table>
 
@@ -625,6 +613,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://menubarx.app/">MenubarX</a></strong><br><sub>Browser in your menu bar. <code>Freemium</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/notchlight.png" width="48" height="48" alt="Notchlight icon"></td>
+<td><strong><a href="https://notchlight.com">Notchlight</a></strong><br><sub>Live widgets on your lock screen and a Dynamic Island in the notch for music, calls, and trips. <code>Paid</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/one-thing.png" width="48" height="48" alt="One Thing icon"></td>
 <td><strong><a href="https://sindresorhus.com/one-thing">One Thing</a></strong><br><sub>Put a single task in your menu bar. <code>Paid</code></sub></td>
 </tr>
@@ -747,6 +739,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <tr>
 <td width="64"><img src="resources/icons/seqlog.png" width="48" height="48" alt="SeqLog icon"></td>
 <td><strong><a href="https://seqlog.com/">SeqLog</a></strong><br><sub>Outliner that stores every note as a plain Markdown file, with backlinks and built-in Git. <code>Free</code></sub></td>
+</tr>
+<tr>
+<td width="64"><img src="resources/icons/sidenotes.png" width="48" height="48" alt="SideNotes icon"></td>
+<td><strong><a href="https://www.apptorium.com/sidenotes">SideNotes</a></strong><br><sub>Notes that slide out from your screen edge to capture tasks, links, and snippets. <code>Paid</code></sub></td>
 </tr>
 <tr>
 <td width="64"><img src="resources/icons/the-archive.png" width="48" height="48" alt="The Archive icon"></td>
@@ -1114,6 +1110,14 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 [Browse photo & video apps with screenshots and pricing on MacNative →](https://macnative.io/categories/photo-video?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=category_photo-video)
 
 <table>
+<tr>
+<td width="64"><img src="resources/icons/footages.png" width="48" height="48" alt="Footages icon"></td>
+<td><strong><a href="https://footages.somenkov.com">Footages</a></strong><br><sub>Imports camera cards and keeps every clip across all your drives in one library. <code>Free</code></sub></td>
+</tr>
+<tr>
+<td width="64"><img src="resources/icons/fuse-caption-studio.png" width="48" height="48" alt="Fuse Caption Studio icon"></td>
+<td><strong><a href="https://fusecaptionstudio.com">Fuse Caption Studio</a></strong><br><sub>Transcribes and translates media into editable captions on a video-editor-style timeline. <code>Freemium</code></sub></td>
+</tr>
 <tr>
 <td width="64"><img src="resources/icons/handbrake.png" width="48" height="48" alt="HandBrake icon"></td>
 <td><strong><a href="https://handbrake.fr/">HandBrake</a></strong><br><sub>Open source video transcoder. <code>Free</code> <code>Open Source</code></sub></td>
