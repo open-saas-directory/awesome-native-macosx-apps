@@ -670,6 +670,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://netnewswire.com/">NetNewsWire</a></strong><br><sub>RSS reader for macOS. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/remio-remote-desktop.png" width="48" height="48" alt="Remio Remote Desktop icon"></td>
+<td><strong><a href="https://remio.net">Remio Remote Desktop</a></strong><br><sub>Remote desktop for a Mac, Windows PC or Linux computer, from a Mac, iPhone, iPad or Android. <code>Freemium</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/surge.png" width="48" height="48" alt="Surge icon"></td>
 <td><strong><a href="https://nssurge.com/">Surge</a></strong><br><sub>Advanced network toolbox for Mac. <code>Paid</code></sub></td>
 </tr>
