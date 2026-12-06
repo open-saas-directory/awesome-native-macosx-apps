@@ -131,9 +131,11 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 
 [Browse AI and automation apps on MacNative →](https://macnative.io/categories/ai-automation?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=category_ai-automation)
 
-<!-- No entries yet — see CONTRIBUTING.md for how to add one. Keep entries alphabetical and native (no Electron AI wrappers). -->
-
 <table>
+<tr>
+<td width="64"><img src="resources/icons/dictazero.png" width="48" height="48" alt="DictaZero icon"></td>
+<td><strong><a href="https://dictazero.mykkai.com/en/">DictaZero</a></strong><br><sub>Native Swift/C++ AI voice dictation with 121 ms latency, BYOK zero-subscription cloud polish, and 886 MB offline SenseVoice fallback. <code>Free</code> <code>Open Source</code></sub></td>
+</tr>
 </table>
 
 ## Analytics & Monitoring
