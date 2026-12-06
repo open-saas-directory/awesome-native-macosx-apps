@@ -1220,11 +1220,26 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 
 ## Mac App Guides
 
-Go beyond the list with guides from MacNative:
+Go beyond the list with more from MacNative:
 
+**Explore**
+- [Browse every category](https://macnative.io/categories?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=explore_categories) — 400+ hand-picked native Mac apps with screenshots and pricing
+- [Collections](https://macnative.io/collections?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=explore_collections) — curated app sets for designers, writers, developers, and more
+- [Alternatives](https://macnative.io/alternatives?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=explore_alternatives) — native replacements for popular apps like CleanMyMac, Bartender, and Raycast
+- [Open-source Mac apps](https://macnative.io/open-source?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=explore_open_source) — free and open-source apps, ranked by GitHub stars
+- [Deals](https://macnative.io/deals?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=explore_deals) — discount codes straight from the makers
+
+**Free tools**
+- [Electron Detector](https://macnative.io/tools/electron-detector?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=tool_electron_detector) — find the Electron apps on your Mac and their native alternatives
+- [macOS Compatibility Checker](https://macnative.io/tools/macos-compatibility-checker?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=tool_macos_compatibility) — see the newest macOS your Mac can run
+- [Mac Keyboard Symbols](https://macnative.io/tools/mac-keyboard-symbols?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=tool_keyboard_symbols) — copy ⌘ ⌥ ⇧ and other shortcut symbols
+- [PNG to ICNS](https://macnative.io/tools/png-to-icns?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=tool_png_to_icns) — convert a PNG into a macOS app icon
+
+**Guides**
 - [How to check whether a Mac app uses Electron](https://macnative.io/blog/how-to-check-if-mac-app-uses-electron?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=guide_electron)
 - [Raycast vs. Tinycast vs. Vicinae vs. SuperCMD](https://macnative.io/blog/raycast-vs-tinycast-vs-vicinae-vs-supercmd?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=guide_launchers)
 - [Mac clipboard managers without a subscription](https://macnative.io/blog/mac-clipboard-managers-no-subscription?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=guide_clipboard_index)
+- [All guides on the MacNative blog →](https://macnative.io/blog?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=guide_blog_index)
 
 ---
 
