@@ -621,6 +621,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://github.com/nickustinov/itsyhome-macos">Itsyhome</a></strong><br><sub>Smart home meets menu bar. <code>Freemium</code> <code>Open Source</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/lidnight.png" width="48" height="48" alt="Lidnight icon"></td>
+<td><strong><a href="https://lidnight.app/en/?from=awesome">Lidnight</a></strong><br><sub>Keep a lid-closed MacBook awake while AI agents work, with limits and phone approvals. <code>Freemium</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/menubarx.png" width="48" height="48" alt="MenubarX icon"></td>
 <td><strong><a href="https://menubarx.app/">MenubarX</a></strong><br><sub>Browser in your menu bar. <code>Freemium</code></sub></td>
 </tr>
