@@ -625,6 +625,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://github.com/larryxiao/openquack">OpenQuack</a></strong><br><sub>Transcribes a 5-minute clip in 2.8 s — local WhisperKit dictation, noise-robust. ~8 MB native Swift. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/pusharrange.png" width="48" height="48" alt="PushArrange icon"></td>
+<td><strong><a href="https://dotcomjack.com/pusharrange?ref=awesome-native-macosx-apps">PushArrange</a></strong><br><sub>Push the pointer toward your monitor and your two displays rearrange to match. <code>Free</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/sanebar.png" width="48" height="48" alt="SaneBar icon"></td>
 <td><strong><a href="https://sanebar.com">SaneBar</a></strong><br><sub>Privacy-first menu bar manager. Hide and organize icons. <code>Freemium</code></sub></td>
 </tr>
