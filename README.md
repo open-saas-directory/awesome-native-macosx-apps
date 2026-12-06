@@ -993,6 +993,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://etrecheck.com/">EtreCheck</a></strong><br><sub>System configuration and diagnostic reporting. <code>Free</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/fleetrunner.png" width="48" height="48" alt="FleetRunner icon"></td>
+<td><strong><a href="https://vohux.com/fleetrunner">FleetRunner</a></strong><br><sub>Safe launchd job scheduler and firewall for macOS and AI agents with Touch ID approval. <code>Freemium</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/hand-mirror.png" width="48" height="48" alt="Hand Mirror icon"></td>
 <td><strong><a href="https://handmirror.app/">Hand Mirror</a></strong><br><sub>One-click camera check from menu bar. <code>Free</code></sub></td>
 </tr>
