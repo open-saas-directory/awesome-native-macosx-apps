@@ -231,6 +231,7 @@ These apps are listed text-only in the README because no real, official icon cou
 | Quick Look plugins | entry represents a curated collection of many third-party plugins, not a single app — no single icon applies |
 | Thaw | stonerl/Thaw GitHub repo contains no app icon assets (repo has only 2 files) |
 | CoolDock | `resources/icons/cooldock.png` | https://cooldock.app/favicon.png (official site) |
+| Halopen | `resources/icons/halopen.png` | https://halopen.com/icon-512.png (official site; 256 px app-bundle icon) |
 | Loam | `resources/icons/loam.png` | https://github.com/Azilone/Loam.md — App/Sources/Plugins/IntroUI/Resources/Brand/Icon/Loam.png (official repo, resized to 64x64) |
 | Rex | `resources/icons/rex.png` | https://www.superlogical.com/Icon@2x.webp (official site, converted to PNG and resized to 64x64) |
 | DBeard | `resources/icons/dbeard.png` | https://dbeard.app/releases/0.1.7/dbeard-0.1.7-linux-x86_64.tar.gz — share/icons/hicolor/128x128/apps/dbeard.png (official release, resized to 64x64) |
