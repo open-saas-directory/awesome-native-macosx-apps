@@ -1025,6 +1025,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://github.com/exelban/stats">Stats</a></strong><br><sub>macOS system monitor. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/task-manager-pro.png" width="48" height="48" alt="Task Manager Pro icon"></td>
+<td><strong><a href="https://taskmanager.samhq.app">Task Manager Pro</a></strong><br><sub>Native task manager with apps grouped with their helpers, live graphs and energy per app. <code>Paid</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/the-unarchiver.png" width="48" height="48" alt="The Unarchiver icon"></td>
 <td><strong><a href="https://theunarchiver.com/">The Unarchiver</a></strong><br><sub>Extract many archive formats. <code>Free</code></sub></td>
 </tr>
