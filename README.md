@@ -1160,6 +1160,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://www.backspacemac.app/">Backspace</a></strong><br><sub>Provides 1,000+ 4K live wallpapers for the desktop and Lock Screen. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/dreamymac.png" width="48" height="48" alt="DreamyMac icon"></td>
+<td><strong><a href="https://dreamymac.com/">DreamyMac</a></strong><br><sub>Living desktop themes in the menu bar; snow piles on your windows and follows your city's weather. <code>Paid</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/wallspace.png" width="48" height="48" alt="Wallspace icon"></td>
 <td><strong><a href="https://wallspace.app/">Wallspace</a></strong><br><sub>Live Wallpapers for Macos, with custom lock screen. <code>Freemium</code></sub></td>
 </tr>
