@@ -997,6 +997,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://bjango.com/mac/istatmenus/">iStat Menus</a></strong><br><sub>Advanced Mac system monitor. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/launchgate.png" width="48" height="48" alt="LaunchGate icon"></td>
+<td><strong><a href="https://launchgate.dev">LaunchGate</a></strong><br><sub>Hold login items and LaunchAgents until Wi-Fi answers, with stagger delays and startup audit. <code>Subscription</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/linearmouse.png" width="48" height="48" alt="LinearMouse icon"></td>
 <td><strong><a href="https://linearmouse.app">LinearMouse</a></strong><br><sub>The mouse and trackpad utility for Mac. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
