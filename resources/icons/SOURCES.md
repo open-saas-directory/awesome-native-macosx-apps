@@ -83,6 +83,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | Keyboard Maestro | `resources/icons/keyboard-maestro.png` | https://www.keyboardmaestro.com/apple-touch-icon.png (official site) |
 | Keyty | `resources/icons/keyty.png` | https://keyty.app/keyty-apple-touch-icon.png (official site) |
 | Kitty | `resources/icons/kitty.png` | https://sw.kovidgoyal.net/kitty/_static/kitty.svg (official site, rasterized from SVG) |
+| Kage | `resources/icons/kage.png` | https://gitlab.com/YKupriyanov/Kage/-/raw/main/hud/app/AppIcon.png (official repo) |
 | KnockKnock | `resources/icons/knockknock.png` | https://objective-see.org/images/favicon.png (official site) |
 | Knopo | `resources/icons/knopo.png` | GitHub repo alkalim/Knopo — Icon/AppIcon.svg (rasterized from SVG) |
 | LinearMouse | `resources/icons/linearmouse.png` | https://linearmouse.app/apple-touch-icon.png (official site) |
