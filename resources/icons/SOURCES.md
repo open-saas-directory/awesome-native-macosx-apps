@@ -169,6 +169,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | Speakmac | `resources/icons/speakmac.png` | https://www.speakmac.app/favicon-180x180.png (official site) |
 | Stargazer Bar | `resources/icons/stargazer-bar.png` | GitHub repo jazzyalex/stargazer-bar — GHMenuStars/Assets.xcassets/AppIcon.appiconset/icon_256.png |
 | Stats | `resources/icons/stats.png` | https://mac-stats.com/apple-touch-icon.png (official site) |
+| StepCast | `resources/icons/stepcast.png` | GitHub repo zhanghucheng/stepcast — clients/windows-app/stepcast.ico |
 | Strata Files | `resources/icons/strata-files.png` | https://assets.macnative.io/logo/add-app/strata-files.png (MacNative.io listing) |
 | Strongbox | `resources/icons/strongbox.png` | https://strongboxsafe.com/wp-content/uploads/2020/09/cropped-markmc2412_app_icon-1-180x180.png (official site) |
 | SubEthaEdit | `resources/icons/subethaedit.png` | https://subethaedit.net/images/favicon180.png (official site) |
