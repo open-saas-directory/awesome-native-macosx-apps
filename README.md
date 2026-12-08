@@ -895,6 +895,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://shottr.cc/">Shottr</a></strong><br><sub>Screenshot tool with advanced features. <code>Free</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/snapapp.png" width="48" height="48" alt="SnapApp icon"></td>
+<td><strong><a href="https://snapapp.im/">SnapApp</a></strong><br><sub>Native snipping and annotation tool with arrows, blur, redaction, and offline OCR. <code>Freemium</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/xnapper.png" width="48" height="48" alt="Xnapper icon"></td>
 <td><strong><a href="https://xnapper.com/">Xnapper</a></strong><br><sub>Take beautiful screenshots instantly. <code>Freemium</code></sub></td>
 </tr>
