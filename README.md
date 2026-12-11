@@ -871,6 +871,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://cleanshot.com/">CleanShot X</a></strong><br><sub>Capture your Mac's screen like a pro. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/echo99.png" width="48" height="48" alt="echo99 icon"></td>
+<td><strong><a href="https://www.echo99.app/">echo99</a></strong><br><sub>Records calls with on-device transcription and separate mic and system tracks. <code>Free</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/gifox.png" width="48" height="48" alt="Gifox icon"></td>
 <td><strong><a href="https://gifox.app/">Gifox</a></strong><br><sub>Delightful GIF recording and sharing. <code>Paid</code></sub></td>
 </tr>
