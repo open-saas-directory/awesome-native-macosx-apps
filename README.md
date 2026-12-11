@@ -427,6 +427,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://mac.eltima.com/file-manager.html">Commander One</a></strong><br><sub>Dual-pane file manager for macOS. <code>Freemium</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/dirdeck.png" width="48" height="48" alt="DirDeck icon"></td>
+<td><strong><a href="https://dirdeck.com/en/">DirDeck</a></strong><br><sub>Multi-pane file manager with search, archive editing, mind map, disk cleanup &amp; 7-day trial. <code>Paid</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/forklift.png" width="48" height="48" alt="ForkLift icon"></td>
 <td><strong><a href="https://binarynights.com/">ForkLift</a></strong><br><sub>Advanced dual-pane file manager and FTP client. <code>Paid</code></sub></td>
 </tr>
