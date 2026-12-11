@@ -883,6 +883,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://keyty.app/">Keyty</a></strong><br><sub>Visualize keyboard and mouse actions for demos and recordings. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/msnip.png" width="48" height="48" alt="MSnip icon"></td>
+<td><strong><a href="https://msnip.online/">MSnip</a></strong><br><sub>Screenshot, scrolling capture, pinning, MP4/GIF recording, offline OCR, and translation. <code>Free</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/screenfloat.png" width="48" height="48" alt="ScreenFloat icon"></td>
 <td><strong><a href="https://eternalstorms.at/screenfloat/">ScreenFloat</a></strong><br><sub>Screenshot utility with floating thumbnails. <code>Paid</code> <code>EU</code></sub></td>
 </tr>
