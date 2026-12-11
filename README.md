@@ -296,6 +296,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 </tr>
 <tr>
 <td width="64"><img src="resources/icons/iconjar.png" width="48" height="48" alt="IconJar icon"></td>
+</tr>
+<tr>
+<td width="64"><img src="https://refto.one/favicon.ico" width="48" height="48" alt="Refto icon"></td>
+<td><strong><a href="https://refto.one/">Refto</a></strong><br><sub>Local-first visual reference library and moodboard app for macOS with offline AI search. <code>Paid</code></sub></td>
 <td><strong><a href="https://geticonjar.com/">IconJar</a></strong><br><sub>Icon management tool for designers. <code>Paid</code></sub></td>
 </tr>
 <tr>
