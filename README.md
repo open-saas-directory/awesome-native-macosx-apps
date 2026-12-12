@@ -1160,6 +1160,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://www.backspacemac.app/">Backspace</a></strong><br><sub>Provides 1,000+ 4K live wallpapers for the desktop and Lock Screen. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/deskweb.png" width="48" height="48" alt="DeskWeb icon"></td>
+<td><strong><a href="https://github.com/FernandoWahl/deskweb">DeskWeb</a></strong><br><sub>Any web page as the desktop wallpaper, one URL per display, with live widgets. <code>Free</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/wallspace.png" width="48" height="48" alt="Wallspace icon"></td>
 <td><strong><a href="https://wallspace.app/">Wallspace</a></strong><br><sub>Live Wallpapers for Macos, with custom lock screen. <code>Freemium</code></sub></td>
 </tr>
