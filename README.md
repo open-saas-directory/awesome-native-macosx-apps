@@ -648,6 +648,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td width="64"><img src="resources/icons/translateair.png" width="48" height="48" alt="TranslateAir icon"></td>
 <td><strong><a href="https://www.translateair.com/">TranslateAir</a></strong><br><sub>AI translation and OCR from the menu bar, 100+ languages. <code>Freemium</code></sub></td>
 </tr>
+<tr>
+<td width="64"><img src="resources/icons/vent.png" width="48" height="48" alt="Vent icon"></td>
+<td><strong><a href="https://github.com/Fallet666/vent">Vent</a></strong><br><sub>Set a target temperature, save fan profiles and see when your Mac’s fans may be loud. <code>Free</code> <code>Open Source</code></sub></td>
+</tr>
 </table>
 
 ## Network Tools
