@@ -194,6 +194,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | Ulysses | `resources/icons/ulysses.png` | https://ulysses.app/assets/images/favicon/apple-touch-icon.png?v1 (official site) |
 | Unclutter | `resources/icons/unclutter.png` | https://unclutterapp.com/images/unclutter/app-icon/256.png (official site) |
 | Usage | `resources/icons/usage.png` | https://framerusercontent.com/images/DjRjdI3VbfdbORh5tXnsvnimJ0.png (official site) |
+| Vent | `resources/icons/vent.png` | https://github.com/Fallet666/vent/blob/5fa887ce0296eab3d6edb7b71b3cff93c0d8cb6c/docs/images/vent.png (official repository) |
 | VLC | `resources/icons/vlc.png` | https://images.videolan.org/images/favicon.ico (official site) |
 | Vibedock | `resources/icons/vibedock.png` | https://vibedock.dev/icon.png (official site) |
 | VimR | `resources/icons/vimr.png` | https://twitter.com/apple-touch-icon.png (official site) |
