@@ -822,6 +822,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://www.keyboardmaestro.com/">Keyboard Maestro</a></strong><br><sub>Automate applications and websites. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/macpalm-pro.png" width="48" height="48" alt="MacPalm Pro icon"></td>
+<td><strong><a href="https://macpalmpro.github.io/">MacPalm Pro</a></strong><br><sub>Run shortcuts by tapping the palm rests of a compatible Apple silicon MacBook. <code>Paid</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/omnifocus.png" width="48" height="48" alt="OmniFocus icon"></td>
 <td><strong><a href="https://www.omnigroup.com/omnifocus/">OmniFocus</a></strong><br><sub>Professional-grade task management. <code>Paid</code></sub></td>
 </tr>
