@@ -981,6 +981,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://displaybuddy.app/">DisplayBuddy</a></strong><br><sub>Control the real brightness of monitors directly from Mac. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/dualsensemac.png" width="48" height="48" alt="DualSenseMac icon"></td>
+<td><strong><a href="https://github.com/samuelsluiter-cyber/DualSenseMac">DualSenseMac</a></strong><br><sub>Native Swift 6 controller app for PS5 DualSense &amp; DS4 with full Mac control, custom Adaptive Triggers, and USB-C Audio-to-Haptics. <code>Free</code> <code>Open Source</code> <code>EU</code></sub></td>
+</tr>
+<tr>
 <td width="64"></td>
 <td><strong><a href="https://enduranceapp.com/">Endurance</a></strong><br><sub>Extend your MacBook's battery life. <code>Paid</code></sub></td>
 </tr>
