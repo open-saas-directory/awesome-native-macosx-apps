@@ -957,6 +957,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://github.com/kyleneideck/BackgroundMusic">Background Music</a></strong><br><sub>Control audio per-application. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/bluenap.png" width="48" height="48" alt="BlueNap icon"></td>
+<td><strong><a href="https://app.needai.top/app/bluenap">BlueNap</a></strong><br><sub>Automatically disables Bluetooth and Wi-Fi during Mac sleep and restores them on wake. <code>Free</code> <code>Open Source</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/coconutbattery.png" width="48" height="48" alt="coconutBattery icon"></td>
 <td><strong><a href="https://www.coconut-flavour.com/coconutbattery/">coconutBattery</a></strong><br><sub>Check battery health and status. <code>Free</code></sub></td>
 </tr>
