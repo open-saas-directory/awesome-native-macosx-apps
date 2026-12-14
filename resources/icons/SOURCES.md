@@ -11,6 +11,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | AlDente | `resources/icons/aldente.png` | https://apphousekitchen.com/wp-content/uploads/2024/12/cropped-AHK-Web-Icon-180x180.png (official site) |
 | Alacritty | `resources/icons/alacritty.png` | https://alacritty.org/alacritty-simple.svg (official site, rasterized from SVG) |
 | Alfred | `resources/icons/alfred.png` | https://www.alfredapp.com/apple-touch-icon.png (official site) |
+| AppPad | `resources/icons/apppad.png` | https://apppad.app/assets/images/apppad-icon-512.png (official site) |
 | Amethyst | `resources/icons/amethyst.png` | https://ianyh.com/images/amethyst.png (official site) |
 | Arq | `resources/icons/arq.png` | https://www.arqbackup.com/apple-icon-180x180.png (official site) |
 | BBEdit | `resources/icons/bbedit.png` | https://www.barebones.com/favicon.png (official site) |
