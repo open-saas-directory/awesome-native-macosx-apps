@@ -842,6 +842,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://snippety.app">Snippety</a></strong><br><sub>Advanced snippets manager for macOS and iOS. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/tactile.png" width="48" height="48" alt="Tactile icon"></td>
+<td><strong><a href="https://app.needai.top/app/tactile">Tactile</a></strong><br><sub>Trackpad and Magic Mouse gestures, character stroke actions, and window snapping. <code>Freemium</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/taskpaper.png" width="48" height="48" alt="TaskPaper icon"></td>
 <td><strong><a href="https://www.taskpaper.com/">TaskPaper</a></strong><br><sub>Plain text to-do lists. <code>Paid</code></sub></td>
 </tr>
