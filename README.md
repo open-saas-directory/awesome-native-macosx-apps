@@ -822,6 +822,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://www.keyboardmaestro.com/">Keyboard Maestro</a></strong><br><sub>Automate applications and websites. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/kitetasks.png" width="48" height="48" alt="KiteTasks icon"></td>
+<td><strong><a href="https://kitetasks.com">KiteTasks</a></strong><br><sub>Google Tasks client with Kanban, Today and Calendar views, menu bar capture and widgets. <code>Subscription</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/omnifocus.png" width="48" height="48" alt="OmniFocus icon"></td>
 <td><strong><a href="https://www.omnigroup.com/omnifocus/">OmniFocus</a></strong><br><sub>Professional-grade task management. <code>Paid</code></sub></td>
 </tr>
