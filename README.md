@@ -745,6 +745,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://www.apptorium.com/sidenotes">SideNotes</a></strong><br><sub>Notes that slide out from your screen edge to capture tasks, links, and snippets. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/sumi.png" width="48" height="48" alt="Sumi icon"></td>
+<td><strong><a href="https://sumi.mikaili.io">Sumi</a></strong><br><sub>Outliner that opens a Logseq graph or Obsidian vault folder in place, as plain Markdown. <code>Paid</code> <code>EU</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/the-archive.png" width="48" height="48" alt="The Archive icon"></td>
 <td><strong><a href="https://zettelkasten.de/the-archive/">The Archive</a></strong><br><sub>Note-taking app for writers and researchers. <code>Paid</code></sub></td>
 </tr>
