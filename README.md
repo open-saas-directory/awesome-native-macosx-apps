@@ -1005,6 +1005,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://sindresorhus.com/lungo">Lungo</a></strong><br><sub>Prevent your Mac from going to sleep. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/mirrorcord.png" width="48" height="48" alt="Mirrorcord icon"></td>
+<td><strong><a href="https://az-13.github.io/mirrorcord/">Mirrorcord</a></strong><br><sub>Mirror and control a USB-connected iPhone from any Mac, Intel or Apple silicon. <code>Free</code> <code>Open Source</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/mole.png" width="48" height="48" alt="Mole icon"></td>
 <td><strong><a href="https://mole.fit/">Mole</a></strong><br><sub>Clean caches, manage apps, analyze disk space, and monitor system status. <code>Paid</code></sub></td>
 </tr>
