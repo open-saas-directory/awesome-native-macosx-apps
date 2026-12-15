@@ -582,7 +582,7 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 </tr>
 <tr>
 <td width="64"><img src="resources/icons/cockpit.png" width="48" height="48" alt="Cockpit icon"></td>
-<td><strong><a href="https://yorben.me/#cockpit">Cockpit</a></strong><br><sub>Open-source daily productivity heads-up display and menu bar workspace dashboard. <code>Free</code> <code>Open Source</code></sub></td>
+<td><strong><a href="https://yorben.me/cockpit/">Cockpit</a></strong><br><sub>Free daily dashboard: calendar, Notion tasks, the mail that needs a reply and music in one window, around a 24-hour day dial; the menu bar light shows when something needs you. <code>Free</code></sub></td>
 </tr>
 <tr>
 <td width="64"><img src="resources/icons/commitments.png" width="48" height="48" alt="Commitments icon"></td>
