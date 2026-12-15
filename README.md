@@ -198,6 +198,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://browser.kagi.com/">Orion</a></strong><br><sub>Lightweight WebKit browser with zero telemetry. <code>Free</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/pane.png" width="48" height="48" alt="Pane icon"></td>
+<td><strong><a href="https://rounded.works/">Pane</a></strong><br><sub>Arc-inspired Chromium browser with isolated, disk-encrypted profiles, proxies, and extensions. <code>Free</code> <code>Open Source</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/zen-browser.png" width="48" height="48" alt="Zen Browser icon"></td>
 <td><strong><a href="https://zen-browser.app/">Zen Browser</a></strong><br><sub>Privacy-focused, customizable browser built on Firefox. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
