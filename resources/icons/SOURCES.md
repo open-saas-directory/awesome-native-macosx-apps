@@ -110,6 +110,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | Muxie | `resources/icons/muxie.png` | https://muxie.duhnnie.com/favicon.png (official site) |
 | NameQuick | `resources/icons/namequick.png` | https://www.namequick.app/favicon-16x16.png (official site) |
 | Neon Vision Editor | `resources/icons/neon-vision-editor.png` | https://h3pdesign.github.io/Neon-Vision-Editor/docs/media/neon-icon-180.png (official site) |
+| NeoTiler | `resources/icons/neotiler.png` | https://getneotiler.com/neotiler-logo.png (official site, resized to 64x64) |
 | NetNewsWire | `resources/icons/netnewswire.png` | https://netnewswire.com/images/nnw7.0-appicon-ios-dark.png (official site) |
 | Nice.md | `resources/icons/nice-md.png` | https://nicemd.app/apple-touch-icon.png (official site) |
 | Notational Velocity | `resources/icons/notational-velocity.png` | GitHub repo scrod/nv — Images/Notality.icns (original product name; converted from .icns) |
