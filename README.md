@@ -806,6 +806,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://blurtblurt.com">Blurt</a></strong><br><sub>Hold-a-hotkey dictation that pastes cleaned-up text into any app, using AssemblyAI cloud speech-to-text. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/distillrow.png" width="48" height="48" alt="Distillrow icon"></td>
+<td><strong><a href="https://distillrow.com">Distillrow</a></strong><br><sub>No-code machine learning on CSV and Excel files, trained on your Mac. <code>Freemium</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/due.png" width="48" height="48" alt="Due icon"></td>
 <td><strong><a href="https://www.dueapp.com/">Due</a></strong><br><sub>Reminders with persistent alerts. <code>Paid</code></sub></td>
 </tr>
