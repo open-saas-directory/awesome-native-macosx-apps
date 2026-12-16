@@ -65,6 +65,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | Glance | `resources/icons/glance.png` | https://glance.md/apple-touch-icon.png (official site) |
 | Hand Mirror | `resources/icons/hand-mirror.png` | https://handmirror.app/favicon.ico (official site) |
 | HandBrake | `resources/icons/handbrake.png` | https://handbrake.fr/apple-touch-icon.png (official site) |
+| HenkanX | `resources/icons/henkanx.png` | https://haiyami.com/wp-content/themes/haiyami/img/press/henkanx-icon-512.png (official site) |
 | Hazel | `resources/icons/hazel.png` | https://www.noodlesoft.com/favicon.png.pagespeed.ce.MLvWZiLaSL.png (official site) |
 | Headroom | `resources/icons/headroom.png` | GitHub repo patwalls/headroom — site/public/icon-512.png (headroom.walls.sh returns 401 directly) |
 | Hidden Bar | `resources/icons/hidden-bar.png` | GitHub repo dwarvesf/hidden — hidden/Assets.xcassets/AppIcon.appiconset/icon_256@2x.png |

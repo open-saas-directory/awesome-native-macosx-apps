@@ -1123,6 +1123,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://handbrake.fr/">HandBrake</a></strong><br><sub>Open source video transcoder. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/henkanx.png" width="48" height="48" alt="HenkanX icon"></td>
+<td><strong><a href="https://haiyami.com/henkanx/">HenkanX</a></strong><br><sub>34 tools for video, audio and pictures on your Mac: compress, convert, subtitles, upscale, remove backgrounds. <code>Paid</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/iina.png" width="48" height="48" alt="IINA icon"></td>
 <td><strong><a href="https://iina.io/">IINA</a></strong><br><sub>Modern media player for macOS. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
