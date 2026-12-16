@@ -194,6 +194,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 
 <table>
 <tr>
+<td width="64"><img src="resources/icons/cam.png" width="48" height="48" alt="Cam icon"></td>
+<td><strong><a href="https://github.com/cam-browser/cam-browser">Cam</a></strong><br><sub>Native Swift browser for macOS 26 with Liquid Glass and ad blocking. <code>Free</code> <code>Open Source</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/orion.png" width="48" height="48" alt="Orion icon"></td>
 <td><strong><a href="https://browser.kagi.com/">Orion</a></strong><br><sub>Lightweight WebKit browser with zero telemetry. <code>Free</code></sub></td>
 </tr>
