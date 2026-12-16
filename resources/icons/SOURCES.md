@@ -161,6 +161,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | Sketch | `resources/icons/sketch.png` | https://www.sketch.com/images/metadata/icon-180.png (official site) |
 | Skim | `resources/icons/skim.png` | https://skim-app.sourceforge.io/images/skim32.png (official site) |
 | Sleeve | `resources/icons/sleeve.png` | https://replay.software/sleeve/favicon-180.png (official site) |
+| Slot | `resources/icons/slot.png` | GitHub repo xiray/slot — Resources/AppIcon.png (official repository) |
 | SnipperApp 3 | `resources/icons/snipperapp-3.png` | https://snipperapp.com/app_icon_light.png (official site) |
 | Snippety | `resources/icons/snippety.png` | https://snippety.app/images/apple-touch-icon.png (official site) |
 | Soulver | `resources/icons/soulver.png` | https://soulver.app/apple-touch-icon.png (official site) |
