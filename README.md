@@ -107,9 +107,11 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 
 [Browse AI and automation apps on MacNative →](https://macnative.io/categories/ai-automation?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=category_ai-automation)
 
-<!-- No entries yet — see CONTRIBUTING.md for how to add one. Keep entries alphabetical and native (no Electron AI wrappers). -->
-
 <table>
+<tr>
+<td width="64"><img src="resources/icons/atat.png" width="48" height="48" alt="AtAt icon"></td>
+<td><strong><a href="https://atatapp.com/">AtAt</a></strong><br><sub>Call Claude Code, Codex, API keys, or local models anywhere with @@, plus capture and clipboard. <code>Freemium</code></sub></td>
+</tr>
 </table>
 
 ## Analytics & Monitoring
