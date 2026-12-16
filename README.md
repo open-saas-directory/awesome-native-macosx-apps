@@ -630,7 +630,7 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 </tr>
 <tr>
 <td width="64"><img src="resources/icons/sanebar.png" width="48" height="48" alt="SaneBar icon"></td>
-<td><strong><a href="https://sanebar.com">SaneBar</a></strong><br><sub>Hide and organize menu bar icons to reduce clutter. <code>Paid</code></sub></td>
+<td><strong><a href="https://sanebar.com">SaneBar</a></strong><br><sub>Privacy-first menu bar manager with a built-in SaneBar icon library. <code>Paid</code></sub></td>
 </tr>
 <tr>
 <td width="64"><img src="resources/icons/stargazer-bar.png" width="48" height="48" alt="Stargazer Bar icon"></td>
