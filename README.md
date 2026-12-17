@@ -299,6 +299,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://geticonjar.com/">IconJar</a></strong><br><sub>Icon management tool for designers. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/irogasane.png" width="48" height="48" alt="Irogasane icon"></td>
+<td><strong><a href="https://irogasane.com">Irogasane</a></strong><br><sub>Build colour palettes, themes, mockups, and WCAG/APCA contrast checks from one colour. <code>Free</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/sketch.png" width="48" height="48" alt="Sketch icon"></td>
 <td><strong><a href="https://www.sketch.com/">Sketch</a></strong><br><sub>Professional digital design for Mac. <code>Subscription</code> <code>EU</code></sub></td>
 </tr>
