@@ -236,6 +236,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://github.com/p0deje/Maccy">Maccy</a></strong><br><sub>Lightweight clipboard manager with search. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/apaste.png" width="48" height="48" alt="aPaste icon"></td>
+<td><strong><a href="https://apaste.alliot.tech">aPaste</a></strong><br><sub>Keyboard-first clipboard manager with pinboards, instant search, and folder sync. <code>Free</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/copyclip.png" width="48" height="48" alt="CopyClip icon"></td>
 <td><strong><a href="https://fiplab.com/apps/copyclip-for-mac">CopyClip</a></strong><br><sub>Lightweight clipboard history manager. <code>Free</code></sub></td>
 </tr>
