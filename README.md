@@ -390,6 +390,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td width="64"><img src="resources/icons/mimestream.png" width="48" height="48" alt="Mimestream icon"></td>
 <td><strong><a href="https://mimestream.com/">Mimestream</a></strong><br><sub>Native Gmail client for macOS. <code>Paid</code></sub></td>
 </tr>
+<tr>
+<td width="64"><img src="resources/icons/zora.png" width="48" height="48" alt="zora icon"></td>
+<td><strong><a href="https://zoramail.app">zora</a></strong><br><sub>Calm email client for Gmail and IMAP/SMTP, with mail kept on your Mac. <code>Paid</code> <code>EU</code></sub></td>
+</tr>
 </table>
 
 ## Finance
