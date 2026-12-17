@@ -491,6 +491,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://flyingmeat.com/acorn/">Acorn</a></strong><br><sub>Full-featured photo editor designed for humans. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/anylut-studio.png" width="48" height="48" alt="AnyLUT Studio icon"></td>
+<td><strong><a href="https://anylut.com/studio/">AnyLUT Studio</a></strong><br><sub>RAW photo editor and library for grading photos with LUTs, curves and masks. <code>Paid</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/imageoptim.png" width="48" height="48" alt="ImageOptim icon"></td>
 <td><strong><a href="https://imageoptim.com/">ImageOptim</a></strong><br><sub>Compress images without losing quality. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
