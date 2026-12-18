@@ -27,6 +27,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | Chronicle | `resources/icons/chronicle.png` | https://i0.wp.com/chronicleapp.com/wp-content/uploads/2021/08/cropped-Icon-MacOS-512x512%401x-1.png?fit=180%2C180&ssl=1 (official site) |
 | CleanShot X | `resources/icons/cleanshot-x.png` | https://cleanshot.com/favicon@2x.png (official site) |
 | ClearDisk | `resources/icons/cleardisk.png` | GitHub repo bysiber/cleardisk — Resources/AppIcon.png |
+| Clearpane | `resources/icons/clearpane.png` | https://getclearpane.app/img/clearpane-256.png (official site, resized to 64x64) |
 | CodeEdit | `resources/icons/codeedit.png` | https://codeedit.app/favicon.png (official site) |
 | Cog | `resources/icons/cog.png` | https://cog.losno.co/apple-touch-icon.png (official site) |
 | ColorSlurp | `resources/icons/colorslurp.png` | https://colorslurp.com/favicons/apple-touch-icon.png (official site) |
