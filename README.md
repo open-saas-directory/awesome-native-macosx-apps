@@ -219,6 +219,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://horacal.app">hora Calendar</a></strong><br><sub>Google Calendar client for macOS with API connection. <code>Suscription</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/hourslate.png" width="48" height="48" alt="HourSlate icon"></td>
+<td><strong><a href="https://clydetools.com/hourslate/">HourSlate</a></strong><br><sub>Offline menu bar time tracker, Harvest CSV importer, and PDF invoice maker for solo freelancers. <code>Freemium</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/itsycal.png" width="48" height="48" alt="Itsycal icon"></td>
 <td><strong><a href="https://www.mowglii.com/itsycal/">Itsycal</a></strong><br><sub>Tiny menu bar calendar. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
@@ -908,6 +912,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <tr>
 <td width="64"><img src="resources/icons/cryptomator.png" width="48" height="48" alt="Cryptomator icon"></td>
 <td><strong><a href="https://cryptomator.org/">Cryptomator</a></strong><br><sub>Multi-platform client-side encryption. <code>Free</code> <code>Open Source</code> <code>EU</code></sub></td>
+</tr>
+<tr>
+<td width="64"><img src="resources/icons/curtain.png" width="48" height="48" alt="Curtain icon"></td>
+<td><strong><a href="https://clydetools.com/">Curtain</a></strong><br><sub>Privacy blackout and click shield for screen sharing and AI screen agents, with zero Screen Recording permission. <code>Paid</code></sub></td>
 </tr>
 <tr>
 <td width="64"><img src="resources/icons/knockknock.png" width="48" height="48" alt="KnockKnock icon"></td>
