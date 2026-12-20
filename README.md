@@ -613,6 +613,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://menubarx.app/">MenubarX</a></strong><br><sub>Browser in your menu bar. <code>Freemium</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/modelbar.png" width="48" height="48" alt="ModelBar icon"></td>
+<td><strong><a href="https://github.com/matteocrippa/modelbar">ModelBar</a></strong><br><sub>Run local MLX models from the menu bar. <code>Free</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/notchlight.png" width="48" height="48" alt="Notchlight icon"></td>
 <td><strong><a href="https://notchlight.com">Notchlight</a></strong><br><sub>Live widgets on your lock screen and a Dynamic Island in the notch for music, calls, and trips. <code>Paid</code></sub></td>
 </tr>
