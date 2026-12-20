@@ -565,6 +565,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://www.macbartender.com/">Bartender</a></strong><br><sub>Organize your menu bar icons. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/chatmender.png" width="48" height="48" alt="Chatmender icon"></td>
+<td><strong><a href="https://chatmender.com">Chatmender</a></strong><br><sub>Turns German, French, Italian or Spanish into English in place, with an on-device model. <code>Paid</code> <code>EU</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/commitments.png" width="48" height="48" alt="Commitments icon"></td>
 <td><strong><a href="https://commitments.pages.dev/">Commitments</a></strong><br><sub>Your tasks in menu bar. <code>Paid</code></sub></td>
 </tr>
