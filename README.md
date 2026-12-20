@@ -338,6 +338,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://dmgkit.app">DMGKit</a></strong><br><sub>Signs, notarizes, staples, and packages Mac apps into DMG or PKG installers. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/geecompare.png" width="48" height="48" alt="GeeCompare icon"></td>
+<td><strong><a href="https://geecompare.com/">GeeCompare</a></strong><br><sub>Compare and merge folders, text, tables, hex, pictures and documents. <code>Free</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/macsmith.png" width="48" height="48" alt="Macsmith icon"></td>
 <td><strong><a href="https://macsmith.app/">Macsmith</a></strong><br><sub>GUI for CLI dev tools like Homebrew, mise, nvm, Colima, and local databases. <code>Freemium</code></sub></td>
 </tr>
@@ -462,6 +466,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <tr>
 <td width="64"><img src="resources/icons/fork.png" width="48" height="48" alt="Fork icon"></td>
 <td><strong><a href="https://git-fork.com/">Fork</a></strong><br><sub>Fast and friendly Git client for Mac. <code>Free</code></sub></td>
+</tr>
+<tr>
+<td width="64"><img src="resources/icons/geetree.png" width="48" height="48" alt="GeeTree icon"></td>
+<td><strong><a href="https://geetree.app/">GeeTree</a></strong><br><sub>GPU-rendered Git client for very large repositories, written in Rust. <code>Free</code></sub></td>
 </tr>
 <tr>
 <td width="64"><img src="resources/icons/gitfox.png" width="48" height="48" alt="GitFox icon"></td>
