@@ -670,6 +670,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://netnewswire.com/">NetNewsWire</a></strong><br><sub>RSS reader for macOS. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/pax-connect.png" width="48" height="48" alt="Pax Connect icon"></td>
+<td><strong><a href="https://paxproxy.org/en/">Pax Connect</a></strong><br><sub>Lightweight pure AppKit + sing-box proxy client with per-app TUN routing, 2-hop chains, and leak checks. <code>Free</code> <code>Open Source</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/surge.png" width="48" height="48" alt="Surge icon"></td>
 <td><strong><a href="https://nssurge.com/">Surge</a></strong><br><sub>Advanced network toolbox for Mac. <code>Paid</code></sub></td>
 </tr>
