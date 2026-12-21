@@ -1213,6 +1213,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://highlyopinionated.co/swish/">Swish</a></strong><br><sub>Control windows with trackpad gestures. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/windspace.png" width="48" height="48" alt="WindSpace icon"></td>
+<td><strong><a href="https://windseed.app/windspace">WindSpace</a></strong><br><sub>Native Swift window manager, clipboard history, and app launcher for macOS. <code>Freemium</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/wins.png" width="48" height="48" alt="Wins icon"></td>
 <td><strong><a href="https://wins.cool">Wins</a></strong><br><sub>Bring system-level window management features to macOS. <code>Paid</code></sub></td>
 </tr>
