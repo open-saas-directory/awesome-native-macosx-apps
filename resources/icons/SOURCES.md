@@ -88,6 +88,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | LinearMouse | `resources/icons/linearmouse.png` | https://linearmouse.app/apple-touch-icon.png (official site) |
 | Little Snitch | `resources/icons/little-snitch.png` | https://www.obdev.at/apple-touch-icon.png (official site) |
 | Lockpaw | `resources/icons/lockpaw.png` | https://getlockpaw.com/apple-touch-icon.png (official site) |
+| LofiHood | `resources/icons/lofihood.png` | https://lofihood.com/icon-64.png (official site) |
 | Loop | `resources/icons/loop.png` | GitHub repo MrKai77/Loop — Loop/Assets.xcassets/App Icons/AppIcon-Loop Master.appiconset/appicon_256.png (one of several selectable icon themes; repo has no single default) |
 | Lulu | `resources/icons/lulu.png` | https://objective-see.org/images/favicon.png (official site) |
 | Lungo | `resources/icons/lungo.png` | https://sindresorhus.com/apps/lungo/icon.png (official site) |
