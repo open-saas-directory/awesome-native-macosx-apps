@@ -110,6 +110,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <!-- No entries yet — see CONTRIBUTING.md for how to add one. Keep entries alphabetical and native (no Electron AI wrappers). -->
 
 <table>
+<tr>
+<td width="64"><img src="resources/icons/glidepath.png" width="48" height="48" alt="Glidepath icon"></td>
+<td><strong><a href="https://github.com/Treamz/glidepath">Glidepath</a></strong><br><sub>Computer-use agent that drives your Mac: talk, and it points or clicks through multi-step tasks; risky actions wait for a countdown. <code>Free</code> <code>Open Source</code></sub></td>
+</tr>
 </table>
 
 ## Analytics & Monitoring
