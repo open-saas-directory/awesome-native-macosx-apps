@@ -1115,6 +1115,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 
 <table>
 <tr>
+<td width="64"><img src="resources/icons/far-fruit.png" width="48" height="48" alt="Far Fruit icon"></td>
+<td><strong><a href="https://farfruit.net">Far Fruit</a></strong><br><sub>Native Swift Apple TV remote for menu bar with keyboard typing, app launcher, and Tailscale/VLAN. <code>Paid</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/footages.png" width="48" height="48" alt="Footages icon"></td>
 <td><strong><a href="https://footages.somenkov.com">Footages</a></strong><br><sub>Imports camera cards and keeps every clip across all your drives in one library. <code>Free</code></sub></td>
 </tr>

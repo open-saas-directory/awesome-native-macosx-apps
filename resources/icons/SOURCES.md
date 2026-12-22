@@ -52,6 +52,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | DynamicHorizon | `resources/icons/dynamichorizon.png` | https://dynamichorizon.app/assets/brand/apple-touch-icon.png (official site) |
 | Encrypto | `resources/icons/encrypto.png` | https://cdn3.macpaw.com/images/favicons/apple-touch-icon.png?id=92af76cf08117ef48964c0c815b89f3b (official site) |
 | EtreCheck | `resources/icons/etrecheck.png` | https://etrecheck.com/favicons/apple-icon-180x180.png (official site) |
+| Far Fruit | `resources/icons/far-fruit.png` | Official Mac App Store listing (https://apps.apple.com/app/id6804118125?platform=mac) & official macOS AppIcon asset (64x64) |
 | FSNotes | `resources/icons/fsnotes.png` | https://fsnot.es/apple-touch-icon.png (official site) |
 | Fantastical | `resources/icons/fantastical.png` | https://flexibits.com/apple-touch-icon-152x152.png (official site) |
 | Flow Diagram | `resources/icons/flow-diagram.png` | https://assets.macnative.io/logo/f62774f4-91e0-450f-8dc5-de1af4cc9ae9.png (MacNative.io listing) |
