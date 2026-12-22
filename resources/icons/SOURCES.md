@@ -235,3 +235,4 @@ These apps are listed text-only in the README because no real, official icon cou
 | Loam | `resources/icons/loam.png` | https://github.com/Azilone/Loam.md — App/Sources/Plugins/IntroUI/Resources/Brand/Icon/Loam.png (official repo, resized to 64x64) |
 | Rex | `resources/icons/rex.png` | https://www.superlogical.com/Icon@2x.webp (official site, converted to PNG and resized to 64x64) |
 | DBeard | `resources/icons/dbeard.png` | https://dbeard.app/releases/0.1.7/dbeard-0.1.7-linux-x86_64.tar.gz — share/icons/hicolor/128x128/apps/dbeard.png (official release, resized to 64x64) |
+| zora | `resources/icons/zora.png` | /Applications/zora.app/Contents/Resources/icon.icns from the official release (https://github.com/pwittchen/zora/releases/tag/v0.13.0), converted to PNG and resized to 64x64 |
