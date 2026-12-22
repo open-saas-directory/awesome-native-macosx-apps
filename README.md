@@ -818,6 +818,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://heyfocus.com/">Focus</a></strong><br><sub>Block distracting websites and applications. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"></td>
+<td><strong><a href="https://getkankan.com/">KanKan</a></strong><br><sub>Personal Kanban board for Mac and iPhone with optional iCloud sync. <code>Freemium</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/keyboard-maestro.png" width="48" height="48" alt="Keyboard Maestro icon"></td>
 <td><strong><a href="https://www.keyboardmaestro.com/">Keyboard Maestro</a></strong><br><sub>Automate applications and websites. <code>Paid</code></sub></td>
 </tr>
