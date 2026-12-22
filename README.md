@@ -654,6 +654,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 
 <table>
 <tr>
+<td width="64"><img src="resources/icons/cafesignal.png" width="48" height="48" alt="CafeSignal icon"></td>
+<td><strong><a href="https://cafesignal.com/?utm_source=awesome-native-macosx-apps&utm_medium=listing&utm_campaign=cafesignal-directories">CafeSignal</a></strong><br><sub>Menu bar Wi-Fi helper: ranks open cafe networks, checks the connection, fills simple sign-in pages. <code>Free</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/holeberry.png" width="48" height="48" alt="Holeberry icon"></td>
 <td><strong><a href="https://github.com/pedrovieira/Holeberry">Holeberry</a></strong><br><sub>Monitor and control your Pi-hole instances from the menu bar. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
