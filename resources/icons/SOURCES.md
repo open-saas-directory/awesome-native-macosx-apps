@@ -127,6 +127,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | PDFgear | `resources/icons/pdfgear.png` | https://www.pdfgear.com/img/icon.png (official site) |
 | PDFpenPro | `resources/icons/pdfpenpro.png` | https://www.pdfpen.com/hubfs/favicon-196x196.png (official site) |
 | Paste | `resources/icons/paste.png` | https://pasteapp.io/apple-icon.png?apple-icon.30lesxnlnsdqu.png (official site) |
+| Paste It! | `resources/icons/paste-it.png` | https://github.com/yipeng-git/paste-it/blob/main/Resources/AppIcon.png (official GitHub repository, scaled to 64 px) |
 | Paw | `resources/icons/paw.png` | https://cdn-static.paw.cloud/img/favicons/apple-touch-icon-bca26f2b6a.png (official site) |
 | Pearcleaner | `resources/icons/pearcleaner.png` | https://pearcleaner.com/pear.ico (official site) |
 | Permute | `resources/icons/permute.png` | https://software.charliemonroe.net/assets/img/favicon.png (official site) |
