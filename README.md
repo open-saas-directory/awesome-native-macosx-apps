@@ -4,7 +4,7 @@ Discover high-quality macOS apps built with Swift, SwiftUI, and AppKit — fast,
 
 <p align="center">
   <a href="https://macnative.io/newsletter"><img src="resources/header-cards/newsletter.svg" width="32%" alt="Newsletter: Native apps, in your inbox. Subscribe →"></a>
-  <a href="https://macnative.io/?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=native_apps_list&amp;utm_content=readme_header"><img src="resources/header-cards/directory.svg" width="32%" alt="MacNative.io: Find your next favorite app. Explore the website →"></a>
+  <a href="https://macnative.io/?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=readme_header"><img src="resources/header-cards/directory.svg" width="32%" alt="MacNative.io: Find your next favorite app. Explore the website →"></a>
   <a href="https://macnative.io/submit"><img src="resources/header-cards/submit.svg" width="32%" alt="Submit your app: Built something for Mac? Submit your app →"></a>
 </p>
 
@@ -816,6 +816,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <tr>
 <td width="64"><img src="resources/icons/focus.png" width="48" height="48" alt="Focus icon"></td>
 <td><strong><a href="https://heyfocus.com/">Focus</a></strong><br><sub>Block distracting websites and applications. <code>Paid</code></sub></td>
+</tr>
+<tr>
+<td width="64"></td>
+<td><strong><a href="https://getkankan.com/">KanKan</a></strong><br><sub>Personal Kanban board for Mac and iPhone with optional iCloud sync. <code>Freemium</code></sub></td>
 </tr>
 <tr>
 <td width="64"><img src="resources/icons/keyboard-maestro.png" width="48" height="48" alt="Keyboard Maestro icon"></td>
