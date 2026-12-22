@@ -244,6 +244,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://pasteapp.io/">Paste</a></strong><br><sub>Beautiful clipboard manager with cloud sync. <code>Subscription</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/paste-it.png" width="48" height="48" alt="Paste It! icon"></td>
+<td><strong><a href="https://paste-it.app">Paste It!</a></strong><br><sub>Visual card clipboard manager with project folders, screenshot OCR, and Paste Stack. <code>Free</code> <code>Open Source</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/pesty.png" width="48" height="48" alt="Pesty icon"></td>
 <td><strong><a href="https://github.com/momenbasel/pesty">Pesty</a></strong><br><sub>Native clipboard manager with pinboards and keyboard-driven pasting. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
