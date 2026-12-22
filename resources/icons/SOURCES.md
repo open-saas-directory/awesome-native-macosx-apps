@@ -59,6 +59,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | Fork | `resources/icons/fork.png` | https://git-fork.com/favicon.ico (official site) |
 | ForkLift | `resources/icons/forklift.png` | https://binarynights.com/images/touchicon.png (official site) |
 | Fuse Caption Studio | `resources/icons/fuse-caption-studio.png` | https://assets.macnative.io/logo/fc793a1d-b3ac-4bdb-8320-13d03d6aadf8.png (MacNative.io listing) |
+| Gaze | `resources/icons/gaze.png` | https://gaze.iney.app/appicon-64.png (official site) |
 | Gifox | `resources/icons/gifox.png` | https://gifox.app/asset/favicon/apple-touch-icon.png (official site) |
 | GitFox | `resources/icons/gitfox.png` | https://www.gitfox.app/assets/img/favicon-180.png (official site) |
 | GitUp | `resources/icons/gitup.png` | https://gitup.co/images/icons/favicon_32.png (official site) |

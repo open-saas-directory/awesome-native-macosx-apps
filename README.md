@@ -581,6 +581,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://www.dynamichorizon.app/">DynamicHorizon</a></strong><br><sub>Shows media, notifications, timers, downloads, and controls around the Mac notch. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/gaze.png" width="48" height="48" alt="Gaze icon"></td>
+<td><strong><a href="https://gaze.iney.app/">Gaze</a></strong><br><sub>Screen magnifier and presenter zoom visible on screen shares, with two-finger pinch and pinned lens. <code>Paid</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/hand-mirror.png" width="48" height="48" alt="Hand Mirror icon"></td>
 <td><strong><a href="https://handmirror.app/">Hand Mirror</a></strong><br><sub>One-click camera check from menu bar. <code>Free</code></sub></td>
 </tr>
