@@ -1139,6 +1139,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://movistprime.com/">Movist Pro</a></strong><br><sub>Powerful movie player for macOS. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/native-iptv.png" width="48" height="48" alt="Native IPTV icon"></td>
+<td><strong><a href="https://nativetv.app/">Native IPTV</a></strong><br><sub>4K HDR media player for Plex, Jellyfin, Emby, SMB/NAS, M3U, and Xtream Codes. <code>Freemium</code> <code>EU</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/permute.png" width="48" height="48" alt="Permute icon"></td>
 <td><strong><a href="https://software.charliemonroe.net/permute/">Permute</a></strong><br><sub>Easy-to-use media converter. <code>Paid</code></sub></td>
 </tr>
