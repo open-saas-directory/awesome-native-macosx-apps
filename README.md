@@ -1021,6 +1021,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://pearcleaner.com/">Pearcleaner</a></strong><br><sub>Powerful Mac app cleaner <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/pulli.png" width="48" height="48" alt="Pulli icon"></td>
+<td><strong><a href="https://pulli.app">Pulli</a></strong><br><sub>Native SwiftUI and Rust download manager with crash recovery, browser capture, and scheduling. <code>Freemium</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/rectangle.png" width="48" height="48" alt="Rectangle icon"></td>
 <td><strong><a href="https://rectangleapp.com/">Rectangle</a></strong><br><sub>Window management with keyboard shortcuts. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
