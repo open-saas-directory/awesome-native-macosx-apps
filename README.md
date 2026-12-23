@@ -110,6 +110,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <!-- No entries yet — see CONTRIBUTING.md for how to add one. Keep entries alphabetical and native (no Electron AI wrappers). -->
 
 <table>
+<tr>
+<td width="64"></td>
+<td><strong><a href="https://offerwoo.com/en/">OfferWoo</a></strong><br><sub>Native Apple Silicon interview assistant grounded in your resume with screen-share exclusion. <code>Freemium</code></sub></td>
+</tr>
 </table>
 
 ## Analytics & Monitoring
