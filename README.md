@@ -1181,6 +1181,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://folivora.ai/bettersnaptool">BetterSnapTool</a></strong><br><sub>Window management via snap areas. <code>Paid</code> <code>EU</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/clickagain.png" width="48" height="48" alt="ClickAgain icon"></td>
+<td><strong><a href="https://clickagain.qingtengstudio.com/en/">ClickAgain</a></strong><br><sub>Minimize or hide the active app by clicking its Dock icon again. <code>Free</code> <code>Open Source</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/divvy.png" width="48" height="48" alt="Divvy icon"></td>
 <td><strong><a href="https://mizage.com/divvy/">Divvy</a></strong><br><sub>Window management at its finest. <code>Paid</code></sub></td>
 </tr>
