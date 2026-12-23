@@ -1017,6 +1017,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://www.titanium-software.fr/en/onyx.html">Onyx</a></strong><br><sub>Multifunction utility for macOS. <code>Free</code> <code>EU</code></sub></td>
 </tr>
 <tr>
+<tr>
+<td width="64"><img src="resources/icons/papack.png" width="48" height="48" alt="Papack icon"></td>
+<td><strong><a href="https://github.com/SSStingg/Papack">Papack</a></strong><br><sub>Move apps and data to an external drive; clean junk and orphaned data. <code>Free</code> <code>Open Source</code></sub></td>
+</tr>
 <td width="64"><img src="resources/icons/pearcleaner.png" width="48" height="48" alt="Pearcleaner icon"></td>
 <td><strong><a href="https://pearcleaner.com/">Pearcleaner</a></strong><br><sub>Powerful Mac app cleaner <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
