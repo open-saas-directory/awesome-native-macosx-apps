@@ -240,6 +240,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://fiplab.com/apps/copyclip-for-mac">CopyClip</a></strong><br><sub>Lightweight clipboard history manager. <code>Free</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/deck.png" width="48" height="48" alt="Deck icon"></td>
+<td><strong><a href="https://deckclip.app/">Deck</a></strong><br><sub>Local clipboard history with semantic search, image OCR, and a paste queue. <code>Free</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/paste.png" width="48" height="48" alt="Paste icon"></td>
 <td><strong><a href="https://pasteapp.io/">Paste</a></strong><br><sub>Beautiful clipboard manager with cloud sync. <code>Subscription</code></sub></td>
 </tr>
