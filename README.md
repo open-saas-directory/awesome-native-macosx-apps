@@ -986,6 +986,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 </tr>
 <tr>
 <td width="64"></td>
+<td><strong><a href="https://dogoyoko.com/">Dogoyoko</a></strong><br><sub>Little animated desktop pet dog for the Dock that reacts to AI coding agents. <code>Paid</code></sub></td>
+</tr>
+<tr>
+<td width="64"></td>
 <td><strong><a href="https://enduranceapp.com/">Endurance</a></strong><br><sub>Extend your MacBook's battery life. <code>Paid</code></sub></td>
 </tr>
 <tr>
