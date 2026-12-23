@@ -118,6 +118,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | Nova | `resources/icons/nova.png` | https://nova.app/apple-touch-icon.png (official site) |
 | OmniFocus | `resources/icons/omnifocus.png` | https://www.omnigroup.com/assets/img/logo/BlueOmni.png (official site) |
 | One Thing | `resources/icons/one-thing.png` | https://sindresorhus.com/apps/one-thing/icon.png (official site) |
+| NovaCast | `resources/icons/novacast.png` | https://app.needai.top/uploads/novacast/icon.png (official site, resized to 64x64) |
 | Onyx | `resources/icons/onyx.png` | https://www.titanium-software.fr/apple-icon-180x180.png (official site) |
 | OpenQuack | `resources/icons/openquack.png` | GitHub repo larryxiao/openquack — docs/images/icon-512.png |
 | Orion | `resources/icons/orion.png` | https://orionbrowser.com/apple-touch-icon.png (official site; browser.kagi.com redirects here) |
