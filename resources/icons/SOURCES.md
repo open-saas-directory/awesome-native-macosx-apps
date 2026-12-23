@@ -235,4 +235,4 @@ These apps are listed text-only in the README because no real, official icon cou
 | Loam | `resources/icons/loam.png` | https://github.com/Azilone/Loam.md — App/Sources/Plugins/IntroUI/Resources/Brand/Icon/Loam.png (official repo, resized to 64x64) |
 | Rex | `resources/icons/rex.png` | https://www.superlogical.com/Icon@2x.webp (official site, converted to PNG and resized to 64x64) |
 | DBeard | `resources/icons/dbeard.png` | https://dbeard.app/releases/0.1.7/dbeard-0.1.7-linux-x86_64.tar.gz — share/icons/hicolor/128x128/apps/dbeard.png (official release, resized to 64x64) |
-- `clickagain.png`: https://raw.githubusercontent.com/qingtengCHINA/ClickAgain/main/ClickAgain/Resources/Assets.xcassets/AppIcon.appiconset/icon_128x128@1x.png
+| ClickAgain | `resources/icons/clickagain.png` | https://raw.githubusercontent.com/qingtengCHINA/ClickAgain/main/ClickAgain/Resources/Assets.xcassets/AppIcon.appiconset/icon_128x128@1x.png (official repo, resized to 64x64) |
