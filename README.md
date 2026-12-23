@@ -914,6 +914,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://cryptomator.org/">Cryptomator</a></strong><br><sub>Multi-platform client-side encryption. <code>Free</code> <code>Open Source</code> <code>EU</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/kage.png" width="48" height="48" alt="Kage icon"></td>
+<td><strong><a href="https://gitlab.com/YKupriyanov/Kage">Kage</a></strong><br><sub>Menu bar network shield for TLS privacy, DNS-over-TLS, threat sinkholing, and stealer defense. <code>Free</code> <code>Open Source</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/knockknock.png" width="48" height="48" alt="KnockKnock icon"></td>
 <td><strong><a href="https://objective-see.org/products/knockknock.html">KnockKnock</a></strong><br><sub>See what's persistently installed on your Mac. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
