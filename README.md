@@ -771,6 +771,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 
 <table>
 <tr>
+<td width="64"><img src="resources/icons/book-conqueror.png" width="48" height="48" alt="Book Conqueror icon"></td>
+<td><strong><a href="https://bookconqueror.com">Book Conqueror</a></strong><br><sub>PDF reader with highlights export, read aloud and reading stats. <code>Freemium</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/pdfgear.png" width="48" height="48" alt="PDFgear icon"></td>
 <td><strong><a href="https://www.pdfgear.com/">PDFgear</a></strong><br><sub>Free PDF editor for macOS. <code>Free</code></sub></td>
 </tr>
