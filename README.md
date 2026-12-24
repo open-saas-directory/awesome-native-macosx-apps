@@ -507,6 +507,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://flyingmeat.com/retrobatch/">Retrobatch</a></strong><br><sub>Batch image processing for Mac. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/spark.png" width="48" height="48" alt="Spark icon"></td>
+<td><strong><a href="https://sparkformac.com">Spark</a></strong><br><sub>Local-first visual library for designers with offline search and browser imports. <code>Paid</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/xscope.png" width="48" height="48" alt="xScope icon"></td>
 <td><strong><a href="https://xscopeapp.com/">xScope</a></strong><br><sub>Measure, inspect and test on-screen graphics. <code>Paid</code></sub></td>
 </tr>
