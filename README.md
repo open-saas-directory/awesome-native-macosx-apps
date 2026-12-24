@@ -965,7 +965,7 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 </tr>
 <tr>
 <td width="64"><img src="resources/icons/macoscleaner.png" width="48" height="48" alt="MacOSCleaner icon"></td>
-<td><strong><a href="https://alextkdev.github.io/MacOSCleaner/">MacOSCleaner</a></strong><br><sub>Native SwiftUI cleaner and uninstaller for Apple Silicon with review before cleaning. <code>Free</code></sub></td>
+<td><strong><a href="https://alextkdev.github.io/MacOSCleaner/">MacOSCleaner</a></strong><br><sub>Native SwiftUI cleaner and uninstaller for Apple Silicon with review before cleaning. Free for personal and educational non-commercial use. <code>Free</code></sub></td>
 </tr>
 <tr>
 <td width="64"><img src="resources/icons/mole.png" width="48" height="48" alt="Mole icon"></td>
