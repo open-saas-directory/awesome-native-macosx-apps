@@ -941,6 +941,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td width="64"><img src="resources/icons/shieldxy.png" width="48" height="48" alt="Shieldxy icon"></td>
 <td><strong><a href="https://rockxy.io/shieldxy">Shieldxy</a></strong><br><sub>Native macOS application firewall for monitoring and controlling outbound connections by app. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
+<tr>
+<td width="64"><img src="resources/icons/snap-privacy-trio.png" width="48" height="48" alt="Snap Privacy Trio icon"></td>
+<td><strong><a href="https://github.com/Shah-Limon/macos-snap-privacy-trio">Snap Privacy Trio</a></strong><br><sub>Offline SwiftUI suite for target-size PDF/video compression and Vision screenshot redaction. <code>Free</code></sub></td>
+</tr>
 </table>
 
 ## System Utilities
