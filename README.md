@@ -689,6 +689,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 
 <table>
 <tr>
+<td width="64"><img src="resources/icons/afterword.png" width="48" height="48" alt="Afterword icon"></td>
+<td><strong><a href="https://getafterword.me">Afterword</a></strong><br><sub>Offline Apple Silicon menu-bar meeting and lecture notes saved as plain Markdown with zero bots. <code>Paid</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/bear.png" width="48" height="48" alt="Bear icon"></td>
 <td><strong><a href="https://bear.app/">Bear</a></strong><br><sub>Beautiful, flexible writing app. <code>Freemium</code> <code>EU</code></sub></td>
 </tr>
