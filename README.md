@@ -161,7 +161,7 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 </tr>
 <tr>
 <td width="64"><img src="resources/icons/ploppo.png" width="48" height="48" alt="Ploppo icon"></td>
-<td><strong><a href="https://ploppo.app">Ploppo</a></strong><br><sub>Real mechanical keyboard sounds while you type, from the menu bar. <code>Paid</code></sub></td>
+<td><strong><a href="https://ploppo.app">Ploppo</a></strong><br><sub>Plays sounds as you type, with 43 packs ranging from mechanical keyboards to piano. <code>Paid</code></sub></td>
 </tr>
 <tr>
 <td width="64"><img src="resources/icons/petrichor.png" width="48" height="48" alt="Petrichor icon"></td>
