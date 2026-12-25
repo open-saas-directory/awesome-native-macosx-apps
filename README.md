@@ -914,6 +914,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://cryptomator.org/">Cryptomator</a></strong><br><sub>Multi-platform client-side encryption. <code>Free</code> <code>Open Source</code> <code>EU</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/dotbge.png" width="48" height="48" alt="DotBGE icon"></td>
+<td><strong><a href="https://dotbge.app/macos">DotBGE</a></strong><br><sub>Native file and folder encryption with Finder Quick Actions, RAM-only preview, and Private Vault. <code>Freemium</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/knockknock.png" width="48" height="48" alt="KnockKnock icon"></td>
 <td><strong><a href="https://objective-see.org/products/knockknock.html">KnockKnock</a></strong><br><sub>See what's persistently installed on your Mac. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
