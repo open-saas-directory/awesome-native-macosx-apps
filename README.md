@@ -1136,6 +1136,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 </tr>
 <tr>
 <td width="64"></td>
+<td><strong><a href="https://sameerbajaj.com/tools/macyt/">MacYT</a></strong><br><sub>Native SwiftUI macOS front-end for yt-dlp with format selection, subtitles, and SponsorBlock. <code>Free</code> <code>Open Source</code></sub></td>
+</tr>
+<tr>
+<td width="64"></td>
 <td><strong><a href="https://movistprime.com/">Movist Pro</a></strong><br><sub>Powerful movie player for macOS. <code>Paid</code></sub></td>
 </tr>
 <tr>
