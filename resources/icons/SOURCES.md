@@ -49,6 +49,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | DOT | `resources/icons/dot.png` | https://plastic.audio/dot/img/apple-touch-icon.png (official site) |
 | Dozer | `resources/icons/dozer.png` | GitHub repo Mortennn/Dozer — Dozer/Other/Assets.xcassets/AppIcon.appiconset/Icon_256x256.png |
 | Due | `resources/icons/due.png` | https://www.dueapp.com/apple-touch-icon.png (official site) |
+| Dusty | `resources/icons/dusty.png` | https://toprak.sh/dusty/icon.png (official site) |
 | DynamicHorizon | `resources/icons/dynamichorizon.png` | https://dynamichorizon.app/assets/brand/apple-touch-icon.png (official site) |
 | Encrypto | `resources/icons/encrypto.png` | https://cdn3.macpaw.com/images/favicons/apple-touch-icon.png?id=92af76cf08117ef48964c0c815b89f3b (official site) |
 | EtreCheck | `resources/icons/etrecheck.png` | https://etrecheck.com/favicons/apple-icon-180x180.png (official site) |
