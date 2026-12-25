@@ -957,6 +957,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://freemacsoft.net/appcleaner/">AppCleaner</a></strong><br><sub>Thoroughly uninstall unwanted apps. <code>Free</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/appports.png" width="48" height="48" alt="AppPorts icon"></td>
+<td><strong><a href="https://appports.shimoko.com/">AppPorts</a></strong><br><sub>Move large macOS apps, data, and sandboxed containers to external drives. <code>Free</code> <code>Open Source</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/background-music.png" width="48" height="48" alt="Background Music icon"></td>
 <td><strong><a href="https://github.com/kyleneideck/BackgroundMusic">Background Music</a></strong><br><sub>Control audio per-application. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
