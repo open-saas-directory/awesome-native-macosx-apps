@@ -140,6 +140,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://github.com/kyleneideck/BackgroundMusic">BackgroundMusic</a></strong><br><sub>macOS audio utility to control volume per-app. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
 <tr>
+<td width="64"></td>
+<td><strong><a href="https://haidood.github.io/chroma-release/">Chroma Audio</a></strong><br><sub>Native C++ AUv2/VST3 audio plugins with 5 free forever tools and SHA-256 checksums. <code>Freemium</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/cog.png" width="48" height="48" alt="Cog icon"></td>
 <td><strong><a href="https://cog.losno.co/">Cog</a></strong><br><sub>Audio player for macOS with broad format support. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
