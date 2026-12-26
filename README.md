@@ -942,6 +942,9 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://rockxy.io/shieldxy">Shieldxy</a></strong><br><sub>Native macOS application firewall for monitoring and controlling outbound connections by app. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
 </table>
+<td width="64"><img src="resources/icons/snap-privacy-trio.png" width="48" height="48" alt="Snap Privacy Trio icon"></td>
+<td><strong><a href="https://github.com/amaduesCS/macos-snap-privacy-trio">Snap Privacy Trio</a></strong><br><sub>Offline SwiftUI suite for target-size PDF/video compression and Vision screenshot redaction. <code>Free</code></sub></td>
+| Snap Privacy Trio | `resources/icons/snap-privacy-trio.png` | Extracted via `scripts/extract-icon.sh` from official v1.0.0 release (`SnapBlur-1.0.0-arm64.zip` — https://github.com/amaduesCS/macos-snap-privacy-trio/releases/tag/v1.0.0) |
 
 ## System Utilities
 
