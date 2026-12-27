@@ -693,6 +693,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://bear.app/">Bear</a></strong><br><sub>Beautiful, flexible writing app. <code>Freemium</code> <code>EU</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/brisktype.png" width="48" height="48" alt="BriskType icon"></td>
+<td><strong><a href="https://brisktype.com">BriskType</a></strong><br><sub>Fixes grammar and autocompletes English across Mac apps, using a model on your Mac. <code>Paid</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/craft.png" width="48" height="48" alt="Craft icon"></td>
 <td><strong><a href="https://www.craft.do/">Craft</a></strong><br><sub>Native document editor with sharing. <code>Freemium</code></sub></td>
 </tr>
