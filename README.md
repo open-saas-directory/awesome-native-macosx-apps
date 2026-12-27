@@ -993,6 +993,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://etrecheck.com/">EtreCheck</a></strong><br><sub>System configuration and diagnostic reporting. <code>Free</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/glide-for-mac.png" width="48" height="48" alt="Glide for Mac icon"></td>
+<td><strong><a href="https://www.glidemac.com/en/">Glide for Mac</a></strong><br><sub>External mouse scroll reversal, 21 window snaps, and gestures. <code>Freemium</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/hand-mirror.png" width="48" height="48" alt="Hand Mirror icon"></td>
 <td><strong><a href="https://handmirror.app/">Hand Mirror</a></strong><br><sub>One-click camera check from menu bar. <code>Free</code></sub></td>
 </tr>
