@@ -371,7 +371,7 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 </tr>
 <tr>
 <td width="64"><img src="resources/icons/tapcap.png" width="48" height="48" alt="TapCap icon"></td>
-<td><strong><a href="https://tapcap.dev">TapCap</a></strong><br><sub>Turns UI automations into App Store previews and demo videos, with every touch drawn in. <code>Free</code> <code>Open Source</code></sub></td>
+<td><strong><a href="https://tapcap.dev">TapCap</a></strong><br><sub>Shows every touch in a UI automation, with Metal shaders that glow, spark, and bend the screen. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
 <tr>
 <td width="64"><img src="resources/icons/vibedock.png" width="48" height="48" alt="Vibedock icon"></td>
