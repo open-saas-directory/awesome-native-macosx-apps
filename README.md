@@ -857,6 +857,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td width="64"><img src="resources/icons/speakmac.png" width="48" height="48" alt="Speakmac icon"></td>
 <td><strong><a href="https://www.speakmac.app/">Speakmac</a></strong><br><sub>Offline hotkey dictation for macOS that types into any app using on-device transcription. <code>One-Time Subscription</code></sub></td>
 </tr>
+<tr>
+<td width="64"><img src="resources/icons/whispur.png" width="48" height="48" alt="Whispur icon"></td>
+<td><strong><a href="https://whispur.app">Whispur</a></strong><br><sub>Menu-bar voice dictation for macOS with local-first NVIDIA Parakeet and Apple STT and optional AI cleanup. <code>Free</code> <code>Open Source</code></sub></td>
+</tr>
 </table>
 
 ## Screenshot & Recording
