@@ -77,6 +77,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | ImageOptim | `resources/icons/imageoptim.png` | https://imageoptim.com/icon.png (official site) |
 | Itsycal | `resources/icons/itsycal.png` | https://www.mowglii.com/static/apple-touch-icon.png?v=1789663427 (official site) |
 | Itsyhome | `resources/icons/itsyhome.png` | https://itsyhome.app/apple-touch-icon.png (official site) |
+| Keybit | `resources/icons/keybit.png` | https://www.trykeybit.com/apple-touch-icon.png (official site) |
 | Itsypad | `resources/icons/itsypad.png` | https://itsypad.app/apple-touch-icon.png (official site) |
 | Itsytv | `resources/icons/itsytv.png` | https://itsytv.app/apple-touch-icon.png (official site) |
 | Kap | `resources/icons/kap.png` | https://getkap.co/static/favicon/icon-128.png (official site) |
