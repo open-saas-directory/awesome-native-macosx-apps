@@ -454,6 +454,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td width="64"><img src="resources/icons/strata-files.png" width="48" height="48" alt="Strata Files icon"></td>
 <td><strong><a href="https://stratafiles.app">Strata Files</a></strong><br><sub>Finder alternative with instant search, folder sizes, and a disk usage map. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
+<tr>
+<td width="64"><img src="resources/icons/swizardneo.png" width="48" height="48" alt="SWizardNeo icon"></td>
+<td><strong><a href="https://swizardneo.31tu.com">SWizardNeo</a></strong><br><sub>Transfer files to Nintendo Switch and install games via MTP, DBIbackend, FTP, and Hekate USB. <code>Free</code> <code>Open Source</code></sub></td>
+</tr>
 </table>
 
 ## Git & Version Control
