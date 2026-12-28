@@ -177,6 +177,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | Subscription Day | `resources/icons/subscription-day.png` | https://subsday.appps.od.ua/apple-touch-icon.png?v=2 (official site) |
 | Surge | `resources/icons/surge.png` | https://nssurge.com/favicon.ico (official site) |
 | Swish | `resources/icons/swish.png` | https://highlyopinionated.co/swish/favicon.png (official site) |
+| SWizardNeo | `resources/icons/swizardneo.png` | GitHub repo SSStingg/SWizardNeo — Assets/AppIcon-1024.png (official repo, resized to 64x64) |
 | TablePlus | `resources/icons/tableplus.png` | https://tableplus.com/resources/favicons/apple-icon-180x180.png (official site) |
 | TablePro | `resources/icons/tablepro.png` | https://tablepro.app/logo.png (official site) |
 | TaskPaper | `resources/icons/taskpaper.png` | https://www.taskpaper.com/favicon.ico (official site) |
