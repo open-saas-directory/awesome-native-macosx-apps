@@ -822,6 +822,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://www.keyboardmaestro.com/">Keyboard Maestro</a></strong><br><sub>Automate applications and websites. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/launchos.png" width="48" height="48" alt="LaunchOS icon"></td>
+<td><strong><a href="https://launchosapp.com">LaunchOS</a></strong><br><sub>Native Launchpad alternative with thoughtful, much-needed improvements. <code>Freemium</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/omnifocus.png" width="48" height="48" alt="OmniFocus icon"></td>
 <td><strong><a href="https://www.omnigroup.com/omnifocus/">OmniFocus</a></strong><br><sub>Professional-grade task management. <code>Paid</code></sub></td>
 </tr>
