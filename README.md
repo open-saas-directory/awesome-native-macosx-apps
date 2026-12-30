@@ -826,6 +826,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://www.omnigroup.com/omnifocus/">OmniFocus</a></strong><br><sub>Professional-grade task management. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/pointerbeam.png" width="48" height="48" alt="PointerBeam icon"></td>
+<td><strong><a href="https://mac.thequokkacompany.com/pointerbeam">PointerBeam</a></strong><br><sub>Laser pointer, screen drawing, and highlight frames for Mac presentations. <code>Paid</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/raycast.png" width="48" height="48" alt="Raycast icon"></td>
 <td><strong><a href="https://www.raycast.com/">Raycast</a></strong><br><sub>Blazingly fast extendable launcher. <code>Freemium</code></sub></td>
 </tr>
