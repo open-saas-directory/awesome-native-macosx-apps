@@ -184,6 +184,7 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://rogueamoeba.com/soundsource/">SoundSource</a></strong><br><sub>Superior sound control for macOS. <code>Paid</code></sub></td>
 </tr>
 </table>
+- [Design Context](https://neocortexai.in/design-context) - Chrome extension that extracts DESIGN.md specs, color/font tokens, and Tailwind v4 variables from any webpage.
 
 ## Backup & Sync
 
