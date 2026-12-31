@@ -66,6 +66,14 @@ Sponsored by apps on the [MacNative Pro plan](https://macnative.io/pricing). Nat
 <td width="64"><img src="resources/icons/dbeard.png" width="48" height="48" alt="DBeard icon"></td>
 <td><strong><a href="https://dbeard.app?utm_source=awesome-native-macosx-apps&utm_medium=readme&utm_campaign=featured">DBeard</a></strong><br><sub>One native Mac GUI for 50+ SQL, NoSQL, search, and analytics data sources.</sub></td>
 </tr>
+<tr>
+<td width="64"><img src="resources/icons/moya.png" width="48" height="48" alt="Moya icon"></td>
+<td><strong><a href="https://moya-ai.com/?utm_source=awesome-native-macosx-apps&utm_medium=readme&utm_campaign=featured">Moya</a></strong><br><sub>Brings specialist AI agents to any window on your Mac, so you can get help without breaking your flow.</sub></td>
+</tr>
+<tr>
+<td width="64"><img src="resources/icons/traversal-host.png" width="48" height="48" alt="Traversal Host icon"></td>
+<td><strong><a href="https://usetraversal.app/?utm_source=awesome-native-macosx-apps&utm_medium=readme&utm_campaign=featured">Traversal Host</a></strong><br><sub>See and control your own Mac from an iPhone or iPad. The Mac app is free; the iPhone and iPad app is paid.</sub></td>
+</tr>
 </table>
 
 ---
@@ -895,6 +903,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://www.screenkite.com">ScreenKite</a></strong><br><sub>Screen recording and video editing with auto zoom effect. 4x faster than Screen Studio. <code>Free</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/shotnamer.png" width="48" height="48" alt="Shotnamer icon"></td>
+<td><strong><a href="https://shotnamer.com">Shotnamer</a></strong><br><sub>Renames new screenshots by what is in them, on-device with Apple Intelligence. <code>Freemium</code> <code>EU</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/shottr.png" width="48" height="48" alt="Shottr icon"></td>
 <td><strong><a href="https://shottr.cc/">Shottr</a></strong><br><sub>Screenshot tool with advanced features. <code>Free</code></sub></td>
 </tr>
@@ -1224,11 +1236,26 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 
 ## Mac App Guides
 
-Go beyond the list with guides from MacNative:
+Go beyond the list with more from MacNative:
 
+**Explore**
+- [Browse every category](https://macnative.io/categories?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=explore_categories) — 400+ hand-picked native Mac apps with screenshots and pricing
+- [Collections](https://macnative.io/collections?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=explore_collections) — curated app sets for designers, writers, developers, and more
+- [Alternatives](https://macnative.io/alternatives?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=explore_alternatives) — native replacements for popular apps like CleanMyMac, Bartender, and Raycast
+- [Open-source Mac apps](https://macnative.io/open-source?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=explore_open_source) — free and open-source apps, ranked by GitHub stars
+- [Deals](https://macnative.io/deals?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=explore_deals) — discount codes straight from the makers
+
+**Free tools**
+- [Electron Detector](https://macnative.io/tools/electron-detector?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=tool_electron_detector) — find the Electron apps on your Mac and their native alternatives
+- [macOS Compatibility Checker](https://macnative.io/tools/macos-compatibility-checker?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=tool_macos_compatibility) — see the newest macOS your Mac can run
+- [Mac Keyboard Symbols](https://macnative.io/tools/mac-keyboard-symbols?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=tool_keyboard_symbols) — copy ⌘ ⌥ ⇧ and other shortcut symbols
+- [PNG to ICNS](https://macnative.io/tools/png-to-icns?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=tool_png_to_icns) — convert a PNG into a macOS app icon
+
+**Guides**
 - [How to check whether a Mac app uses Electron](https://macnative.io/blog/how-to-check-if-mac-app-uses-electron?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=guide_electron)
 - [Raycast vs. Tinycast vs. Vicinae vs. SuperCMD](https://macnative.io/blog/raycast-vs-tinycast-vs-vicinae-vs-supercmd?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=guide_launchers)
 - [Mac clipboard managers without a subscription](https://macnative.io/blog/mac-clipboard-managers-no-subscription?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=guide_clipboard_index)
+- [All guides on the MacNative blog →](https://macnative.io/blog?utm_source=github&utm_medium=referral&utm_campaign=native_apps_list&utm_content=guide_blog_index)
 
 ---
 

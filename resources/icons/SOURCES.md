@@ -155,6 +155,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | SelfControl | `resources/icons/selfcontrol.png` | https://selfcontrolapp.com/img/apple-touch-icon-144-precomposed.png (official site) |
 | SeqLog | `resources/icons/seqlog.png` | https://seqlog.com/apple-touch-icon.png (official site) |
 | Shieldxy | `resources/icons/shieldxy.png` | https://rockxy.io/assets/images/shieldxy/logo-256.png (official site) |
+| Shotnamer | `resources/icons/shotnamer.png` | https://shotnamer.com/press/shotnamer-icon-1024.png (official site) |
 | Shottr | `resources/icons/shottr.png` | https://shottr.cc/assets/favicon.png (official site) |
 | SideNotes | `resources/icons/sidenotes.png` | https://assets.macnative.io/logo/f79dbc56-280f-4437-b0eb-048ae09c25da.png (MacNative.io listing) |
 | Sip | `resources/icons/sip.png` | https://sipapp.io/assets/img/favicon/192x192.png (official site) |
@@ -234,4 +235,6 @@ These apps are listed text-only in the README because no real, official icon cou
 | Loam | `resources/icons/loam.png` | https://github.com/Azilone/Loam.md — App/Sources/Plugins/IntroUI/Resources/Brand/Icon/Loam.png (official repo, resized to 64x64) |
 | Rex | `resources/icons/rex.png` | https://www.superlogical.com/Icon@2x.webp (official site, converted to PNG and resized to 64x64) |
 | DBeard | `resources/icons/dbeard.png` | https://dbeard.app/releases/0.1.7/dbeard-0.1.7-linux-x86_64.tar.gz — share/icons/hicolor/128x128/apps/dbeard.png (official release, resized to 64x64) |
+| Moya | `resources/icons/moya.png` | https://assets.macnative.io/logo/ac390f37-1396-4b68-9889-385bfeebf3a4/original.svg (logo submitted to MacNative, rasterized from SVG to 64x64) |
+| Traversal Host | `resources/icons/traversal-host.png` | https://assets.macnative.io/logo/a9b50db6-f4c4-4535-9333-28678fa98837/full.webp (logo submitted to MacNative, converted to PNG and resized to 64x64) |
 | Remio Remote Desktop | `resources/icons/remio-remote-desktop.png` | https://apps.apple.com/app/id6759306575?platform=mac (official Mac App Store listing; the macOS app icon at 64x64) |
