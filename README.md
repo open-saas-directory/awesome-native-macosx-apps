@@ -1123,6 +1123,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 
 <table>
 <tr>
+<td width="64"><img src="resources/icons/emby-companion.png" width="48" height="48" alt="Emby Companion icon"></td>
+<td><strong><a href="https://github.com/ffinly/emby-companion">Emby Companion</a></strong><br><sub>Browse multilingual movie and TV charts, play what you have in Emby, and request what’s missing. <code>Free</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/footages.png" width="48" height="48" alt="Footages icon"></td>
 <td><strong><a href="https://footages.somenkov.com">Footages</a></strong><br><sub>Imports camera cards and keeps every clip across all your drives in one library. <code>Free</code></sub></td>
 </tr>
