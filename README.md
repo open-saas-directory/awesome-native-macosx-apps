@@ -854,6 +854,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://tot.rocks/">Tot</a></strong><br><sub>Elegant text collection on menu bar. <code>Freemium</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/websitelocker.png" width="48" height="48" alt="WebSite Locker icon"></td>
+<td><strong><a href="https://websitelocker.app">WebSite Locker</a></strong><br><sub>Blocks distracting websites and apps, with focus sessions and daily limits. <code>Freemium</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/speakmac.png" width="48" height="48" alt="Speakmac icon"></td>
 <td><strong><a href="https://www.speakmac.app/">Speakmac</a></strong><br><sub>Offline hotkey dictation for macOS that types into any app using on-device transcription. <code>One-Time Subscription</code></sub></td>
 </tr>
