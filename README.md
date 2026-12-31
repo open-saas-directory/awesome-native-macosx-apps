@@ -779,6 +779,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 
 <table>
 <tr>
+<td width="64"><img src="resources/icons/easyseal.png" width="48" height="48" alt="EasySeal icon"></td>
+<td><strong><a href="https://apps.apple.com/app/id1539241240">EasySeal</a></strong><br><sub>Offline electronic seal maker, paper-stamp extractor, and multipage PDF stamper. <code>Freemium</code> <code>Open Source</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/pdfgear.png" width="48" height="48" alt="PDFgear icon"></td>
 <td><strong><a href="https://www.pdfgear.com/">PDFgear</a></strong><br><sub>Free PDF editor for macOS. <code>Free</code></sub></td>
 </tr>
