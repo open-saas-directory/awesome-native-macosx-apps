@@ -155,6 +155,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | SelfControl | `resources/icons/selfcontrol.png` | https://selfcontrolapp.com/img/apple-touch-icon-144-precomposed.png (official site) |
 | SeqLog | `resources/icons/seqlog.png` | https://seqlog.com/apple-touch-icon.png (official site) |
 | Shieldxy | `resources/icons/shieldxy.png` | https://rockxy.io/assets/images/shieldxy/logo-256.png (official site) |
+| Shotnamer | `resources/icons/shotnamer.png` | https://shotnamer.com/press/shotnamer-icon-1024.png (official site) |
 | Shottr | `resources/icons/shottr.png` | https://shottr.cc/assets/favicon.png (official site) |
 | SideNotes | `resources/icons/sidenotes.png` | https://assets.macnative.io/logo/f79dbc56-280f-4437-b0eb-048ae09c25da.png (MacNative.io listing) |
 | Sip | `resources/icons/sip.png` | https://sipapp.io/assets/img/favicon/192x192.png (official site) |
@@ -232,4 +233,6 @@ These apps are listed text-only in the README because no real, official icon cou
 | Thaw | stonerl/Thaw GitHub repo contains no app icon assets (repo has only 2 files) |
 | CoolDock | `resources/icons/cooldock.png` | https://cooldock.app/favicon.png (official site) |
 | Loam | `resources/icons/loam.png` | https://github.com/Azilone/Loam.md — App/Sources/Plugins/IntroUI/Resources/Brand/Icon/Loam.png (official repo, resized to 64x64) |
+| Rex | `resources/icons/rex.png` | https://www.superlogical.com/Icon@2x.webp (official site, converted to PNG and resized to 64x64) |
+| DBeard | `resources/icons/dbeard.png` | https://dbeard.app/releases/0.1.7/dbeard-0.1.7-linux-x86_64.tar.gz — share/icons/hicolor/128x128/apps/dbeard.png (official release, resized to 64x64) |
 | Crest | `resources/icons/crest.png` | https://crestnotch.app/crest-icon-128.png (official site, resized to 64x64) |
