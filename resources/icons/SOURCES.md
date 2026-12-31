@@ -104,6 +104,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | MenubarX | `resources/icons/menubarx.png` | https://menubarx-1251679148.file.myqcloud.com/favicon3.png (official site) |
 | Micro Snitch | `resources/icons/micro-snitch.png` | https://www.obdev.at/apple-touch-icon.png (official site) |
 | Mimestream | `resources/icons/mimestream.png` | https://mimestream.com/assets/icons/apple-touch-icon.png (official site) |
+| Mirrorcord | `resources/icons/mirrorcord.png` | GitHub repo az-13/mirrorcord — docs/icon.png (scaled to 64 px) |
 | Mole | `resources/icons/mole.png` | https://mole.fit/img/favicon-mole-192-ba32c29d.png (official site) |
 | MonitorControl | `resources/icons/monitorcontrol.png` | GitHub repo MonitorControl/MonitorControl — MonitorControl/Assets.xcassets/AppIcon.appiconset/Icon-256.png |
 | Moom | `resources/icons/moom.png` | https://manytricks.com/apple-touch-icon.png (official site) |
