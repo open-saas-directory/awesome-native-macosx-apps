@@ -118,6 +118,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <!-- No entries yet — see CONTRIBUTING.md for how to add one. Keep entries alphabetical and native (no Electron AI wrappers). -->
 
 <table>
+<tr>
+<td width="64"><img src="resources/icons/pippa.png" width="48" height="48" alt="Pippa icon"></td>
+<td><strong><a href="https://heypippa.app/en/">Pippa</a></strong><br><sub>MIT-licensed local AI agent for files, Mail, Calendar, and forms with one-click Undo. <code>Free</code> <code>Open Source</code></sub></td>
+</tr>
 </table>
 
 ## Analytics & Monitoring

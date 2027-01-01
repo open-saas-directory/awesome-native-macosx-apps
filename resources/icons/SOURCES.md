@@ -133,6 +133,7 @@ Each icon was resized to 64x64px for display; no crops or edits beyond resizing/
 | Pesty | `resources/icons/pesty.png` | https://www.moamenbasel.com/pesty/assets/icon.png (official site) |
 | Petrichor | `resources/icons/petrichor.png` | https://petrichor.page/images/apple-touch-icon.png (official site) |
 | Pika | `resources/icons/pika.png` | https://superhighfives.com/assets/favicon-pika.ico (official site) |
+| Pippa | `resources/icons/pippa.png` | https://heypippa.app/icon-512.png (official site icon from tschnorpfeil/pippa, resized to 64x64) |
 | Pixelmator Pro | `resources/icons/pixelmator-pro.png` | Mac App Store artwork for "Pixelmator Pro" by Apple Inc. (via iTunes Lookup API) |
 | Pizzinu | `resources/icons/pizzinu.png` | https://github.com/piratepxl/pizzinu/blob/main/docs/images/icon.png (official GitHub repository) |
 | Postico | `resources/icons/postico.png` | https://eggerapps.at/postico-icon-bw.png (official site) |
