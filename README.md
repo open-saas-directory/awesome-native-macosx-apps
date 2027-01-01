@@ -66,6 +66,14 @@ Sponsored by apps on the [MacNative Pro plan](https://macnative.io/pricing). Nat
 <td width="64"><img src="resources/icons/dbeard.png" width="48" height="48" alt="DBeard icon"></td>
 <td><strong><a href="https://dbeard.app?utm_source=awesome-native-macosx-apps&utm_medium=readme&utm_campaign=featured">DBeard</a></strong><br><sub>One native Mac GUI for 50+ SQL, NoSQL, search, and analytics data sources.</sub></td>
 </tr>
+<tr>
+<td width="64"><img src="resources/icons/moya.png" width="48" height="48" alt="Moya icon"></td>
+<td><strong><a href="https://moya-ai.com/?utm_source=awesome-native-macosx-apps&utm_medium=readme&utm_campaign=featured">Moya</a></strong><br><sub>Brings specialist AI agents to any window on your Mac, so you can get help without breaking your flow.</sub></td>
+</tr>
+<tr>
+<td width="64"><img src="resources/icons/traversal-host.png" width="48" height="48" alt="Traversal Host icon"></td>
+<td><strong><a href="https://usetraversal.app/?utm_source=awesome-native-macosx-apps&utm_medium=readme&utm_campaign=featured">Traversal Host</a></strong><br><sub>See and control your own Mac from an iPhone or iPad. The Mac app is free; the iPhone and iPad app is paid.</sub></td>
+</tr>
 </table>
 
 ---
@@ -112,7 +120,7 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <table>
 <tr>
 <td width="64"><img src="resources/icons/pippa.png" width="48" height="48" alt="Pippa icon"></td>
-<td><strong><a href="https://heypippa.app/en/">Pippa</a></strong><br><sub>Free, MIT-licensed local AI agent for files, Mail, Calendar, and forms with one-click Undo. <code>Free / Open Source</code></sub></td>
+<td><strong><a href="https://heypippa.app/en/">Pippa</a></strong><br><sub>MIT-licensed local AI agent for files, Mail, Calendar, and forms with one-click Undo. <code>Free</code> <code>Open Source</code></sub></td>
 </tr>
 </table>
 
