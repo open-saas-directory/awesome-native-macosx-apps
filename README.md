@@ -1217,6 +1217,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://rectangleapp.com/pro">Rectangle Pro</a></strong><br><sub>Professional window management. <code>Paid</code></sub></td>
 </tr>
 <tr>
+<td width="64"><img src="resources/icons/snapstate.png" width="48" height="48" alt="SnapState icon"></td>
+<td><strong><a href="https://getsnapstate.com">SnapState</a></strong><br><sub>Saves and restores Mac window layouts, apps, Spaces, and browser tabs. <code>Paid</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/swish.png" width="48" height="48" alt="Swish icon"></td>
 <td><strong><a href="https://highlyopinionated.co/swish/">Swish</a></strong><br><sub>Control windows with trackpad gestures. <code>Paid</code></sub></td>
 </tr>
