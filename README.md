@@ -378,6 +378,10 @@ Not sure where to begin? These 6 apps are the most universally useful — instal
 <td><strong><a href="https://developer.apple.com/sf-symbols/">SF Symbols</a></strong><br><sub>Browse and export Apple's SF Symbols. <code>Free</code></sub></td>
 </tr>
 <tr>
+<td width="64"></td>
+<td><strong><a href="https://wangyanshang.github.io/tapdesk/">TapDesk</a></strong><br><sub>Zero-knowledge remote Mac control and Claude Code/Codex CLI approval cockpit. <code>Freemium</code></sub></td>
+</tr>
+<tr>
 <td width="64"><img src="resources/icons/vibedock.png" width="48" height="48" alt="Vibedock icon"></td>
 <td><strong><a href="https://vibedock.dev/">Vibedock</a></strong><br><sub>Manage Claude Code MCP servers from your macOS menu bar. <code>Paid (one-time)</code></sub></td>
 </tr>
